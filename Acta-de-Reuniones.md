@@ -28,7 +28,7 @@ Entre todos y con la poca información de la que disponíamos en el momento, dec
 ## 3. Crear los grupos de trabajo y asignar las tareas
 Bajo los criterios de conocimientos previos sobre el tema y afinidad de los compañeros, definimos los grupos de trabajo que iban a desempeñar las tareas seleccionadas. Planteamos la posibilidad de modificar las siguientes parejas tras la iteración 0:
 - Grupo 1: *Marcelo y Daniel*
-    - Tarea asignada: Ojear las wikis de los repositorios de alumnos anteriores
+    - Tarea asignada: Ojear las wikis de los repositorios de alumnos anteriores  
       Concluída el [23/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/2) (Aunque conste como completada más tarde, en ese momento no sabíamos como abrir y cerrar issues)
 - Grupo 2: *Samuel y Francisco (Paco Moon)*
     - Tarea asignada: Informarse acerca de GitHub  

@@ -35,7 +35,7 @@ Bajo los criterios de conocimientos previos sobre el tema y afinidad de los comp
       Concluída el [24/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/3) (Aunque conste como completada más tarde, en ese momento no sabíamos como abrir y cerrar issues)
 - Grupo 3: *Antonio y Noelia*
     - Tarea asignada: Realizar una lectura intensiva del Enunciado de Prácticas  
-      Concluída el [x/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/1) (Aunque conste como completada más tarde, en ese momento no sabíamos como abrir y cerrar issues)
+      Concluída el [21/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/1) (Aunque conste como completada más tarde, en ese momento no sabíamos como abrir y cerrar issues)
 
 ## 4. Asignar roles del equipo de desarrollo
 Escogimos a los compañeros que iban a desempeñar los roles de Director y Secretario sin apenas dificultades ya que se propusieron ellos mismos como candidatos.

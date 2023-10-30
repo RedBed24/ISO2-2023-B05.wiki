@@ -15,9 +15,9 @@
 - Francisco Javier Luna Ortiz
 
 ## 1. Elegir una fecha para realizar las reuniones periódicamente
-Escogimos martes por la mañana porque planteamos la posibilidad de reunirnos 1 hora antes antes y 15 minutos después de la clase de laboratorio de ISO2:  
+Escogimos **martes por la mañana** porque planteamos la posibilidad de reunirnos 1 hora antes antes y 15 minutos después de la clase de laboratorio de ISO2:  
 - La hora previa la dedicaríamos a poner en común el trabajo de cada uno y tomar decisiones al respecto.   
-- En la reunión posterior comentamos el trabajo que cada grupo llevará a cabo a lo largo de la semana. Realmente, nos sirve para planificar la siguiente reunión mientras no tengamos el calendario de trabajo ni la planificación del proyecto. Una vez los determinemos, probablemente suprimamos esta "reunión posterior", puesto a que puede que resulte innecesaria.
+- En la reunión posterior comentamos el trabajo que cada grupo llevará a cabo a lo largo de la semana. Realmente, nos sirve para planificar la siguiente reunión mientras no tengamos el calendario de trabajo ni la planificación del proyecto. Una vez los determinemos, probablemente suprimamos esta "reunión posterior", puesto que puede resultar innecesaria.
 
 ## 2. Identificar tareas a realizar
 Entre todos y con la poca información de la que disponíamos en el momento, decidimos que las tareas más inmediatas eran las siguientes:
@@ -26,16 +26,18 @@ Entre todos y con la poca información de la que disponíamos en el momento, dec
 - **Ojear las wikis de los repositorios de alumnos anteriores** mostrados en clase para aprender y tomar ideas sobre la metodología de trabajo y la documentación realizada. ([Rosa María Fernandez](https://github.com/RosaMariaFdez/2022-ISO2-BC2) y [Gonzalo Arévalo](https://github.com/GonzaloArevalo0/ISO2-2022-A01)) 
 
 ## 3. Crear los grupos de trabajo y asignar las tareas
-Bajo los criterios de conocimientos previos sobre el tema y afinidad de los compañeros, definimos los grupos de trabajo que iban a desempeñar las tareas seleccionadas. Planteamos la posibilidad de modificar las siguientes parejas tras la iteración 0:
+Bajo los criterios de conocimientos previos sobre el tema y afinidad de los compañeros, **definimos los grupos de trabajo** que iban a desempeñar las tareas seleccionadas. Planteamos la posibilidad de modificar las siguientes parejas tras la iteración 0:
 - Grupo 1: *Marcelo y Daniel*
     - Tarea asignada: Ojear las wikis de los repositorios de alumnos anteriores  
-      Concluída el [23/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/2) (Aunque conste como completada más tarde, en ese momento no sabíamos como abrir y cerrar issues)
+      Concluida el [23/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/2)
 - Grupo 2: *Samuel y Francisco (Paco Moon)*
     - Tarea asignada: Informarse acerca de GitHub  
-      Concluída el [24/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/3) (Aunque conste como completada más tarde, en ese momento no sabíamos como abrir y cerrar issues)
+      Concluida el [24/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/3)
 - Grupo 3: *Antonio y Noelia*
     - Tarea asignada: Realizar una lectura intensiva del Enunciado de Prácticas  
-      Concluída el [21/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/1) (Aunque conste como completada más tarde, en ese momento no sabíamos como abrir y cerrar issues)
+      Concluida el [21/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/1)
+
+En el momento en el que cada pareja terminó su tarea, no sabíamos aún cómo abrir y cerrar issues. Por eso, las respectivas issues quedan completadas más tarde a cuando realmente se realizaron.
 
 ## 4. Asignar roles del equipo de desarrollo
 Escogimos a los compañeros que iban a desempeñar los roles de Director y Secretario sin apenas dificultades ya que se propusieron ellos mismos como candidatos.
@@ -43,4 +45,59 @@ Escogimos a los compañeros que iban a desempeñar los roles de Director y Secre
 - Secretario: *Daniel*
 
 ## 5. Finalizar la reunión recopilando conclusiones constructivas
-Cada uno expuso de manera activa sus puntos de vista. Se han obtenido soluciones rápidas en cuanto a la división del trabajo, poniéndonos de acuerdo con facilidad y nos han surgido preguntas interesantes a realizar en la siguiente clase de laboratorio.
+Cada uno expuso de manera activa sus puntos de vista. Se obtuvieron soluciones rápidas en cuanto a la división del trabajo, poniéndonos de acuerdo con facilidad y nos han surgido preguntas interesantes a realizar en la siguiente clase de laboratorio.
+
+# Reunión #1 (24/10/2023)
+## Planificación de la reunión
+1. Esbozar el formato de nuestra wiki
+2. Entender el enunciado de prácticas 
+3. Acerca de GitHub
+4. Finalizar la reunión recopilando conclusiones constructivas
+  
+## Asistencia
+- Marcelo Chinarro Cabrero
+- Daniel Ayuso Del Campo
+- Samuel Espejo Gil
+- Noelia Díaz-Alejo Alejo
+- Antonio Campallo Gómez
+- Francisco Javier Luna Ortiz
+
+## 1. Esbozar el formato de nuestra wiki
+Tras analizar repositorios de de alumnos anteriores ([Rosa María Fernandez](https://github.com/RosaMariaFdez/2022-ISO2-BC2) y [Gonzalo Arévalo]) creemos conveniente dividir nuestra wiki de la siguiente manera:
+ 
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/25266765-457d-48b4-92f4-814aa914275f)
+
+Así, la wiki estará compuesta por cinco apartados con sus correspondientes subapartados: Home, Reuniones, Iteraciones, Plan de Configuración y Características de calidad.
+
+## 2. Entender el enunciado de prácticas
+El enunciado de la prácticas consiste en lanzar un servicio llamado *Asistencia* que requiere de una **herramienta multidispositivo cliente/servidor** de manera que la aplicación estará enfocada tanto para **dispositivos móviles**, como **aplicación de escritorio** y como **aplicación web**. Por tanto, tenemos 4 sistemas: servidor y los tres tipos de clientes.
+
+El servicio gestiona la asistencia a **4 tipos de eventos**:
+- Eventos docentes
+- Eventos divulgativos
+- Eventos informativos
+- Reuniones directivas
+
+Hay **4 tipos de usuarios**:
+- Organizadores de eventos docentes
+- Organizadores de eventos informativos o divulgativos
+- Gestores de eventos
+- Asistentes a eventos
+
+**En el enunciado identificamos 17 requisitos funcionales** por parte de los organizadores docentes, gestores de eventos y asistentes a eventos. También se indica qué tipos de asistentes pueden acudir a qué tipos de eventos.
+
+Por último, *anotamos otras indicaciones* acerca de la **iteración 0 y final, del equipo de desarrollo, de la gestión de calidad y de la gestión de configuración**. *Se propuso una forma preliminar de afrontar los requisitos funcionales y mapearlos a casos de uso*, pero quedó descartada cuando caímos en que, aunque dos requisitos giren en torno a una misma parte del sistema (por ejemplo, lanzar encuestas de calidad y valorarlas), no podemos asumir que pueden ser englobados en un mismo caso de uso (cada funcionalidad la realiza un actor distinto, los flujos de evento serían diferentes, etc).
+
+## 3. Acerca de GitHub
+Este punto lo dejamos para el final de la reunión porque aún seguíamos sin estar suficientemente familiarizados con GitHub.
+
+Se realizaron algunas pruebas de pull requests e issues en un repositorio aparte con el objetivo de entenderlas mejor. 
+
+## Finalizar la reunión recopilando conclusiones constructivas
+Al acabar la reunión, nos dimos cuenta de que habíamos empleado tiempo de la reunión de más en contar el *formato de la wiki*. 
+
+En relación al *enunciado de prácticas*, fuimos más rápido debido a que, aunque las tareas fueron previamente asignadas a cada pareja, tuvimos tiempo las demás para poder realizar una lectura intensiva del mismo y contribuir al trabajo realizado por Antonio y Noelia. La propuesta preliminar mencionada nos sirvió para debatir acerca de los requisitos funcionales identificados e incluso para plantear una siguiente tarea: **identificar un número limitado de casos de uso** con el fin de reducir la complejidad del problema. Una última anotación que hicimos sobre este punto fue **el reconocimiento de los sistemas** que componen el servicio.
+
+Para acabar, vimos que **debemos adaptarnos todos a GitHub** para poder ser más productivos, aunque sea poco a poco.
+
+Concluida el [30/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/4)

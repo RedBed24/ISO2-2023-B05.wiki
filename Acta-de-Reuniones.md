@@ -47,6 +47,8 @@ Escogimos a los compañeros que iban a desempeñar los roles de Director y Secre
 ## 5. Finalizar la reunión recopilando conclusiones constructivas
 Cada uno expuso de manera activa sus puntos de vista. Se obtuvieron soluciones rápidas en cuanto a la división del trabajo, poniéndonos de acuerdo con facilidad y nos han surgido preguntas interesantes a realizar en la siguiente clase de laboratorio.
 
+---
+
 # Reunión #1 (24/10/2023)
 ## Planificación de la reunión
 1. Esbozar el formato de nuestra wiki
@@ -63,14 +65,14 @@ Cada uno expuso de manera activa sus puntos de vista. Se obtuvieron soluciones r
 - Francisco Javier Luna Ortiz
 
 ## 1. Esbozar el formato de nuestra wiki
-Tras analizar repositorios de de alumnos anteriores ([Rosa María Fernandez](https://github.com/RosaMariaFdez/2022-ISO2-BC2) y [Gonzalo Arévalo]) creemos conveniente dividir nuestra wiki de la siguiente manera:
+Tras analizar repositorios de de alumnos anteriores ([Rosa María Fernandez](https://github.com/RosaMariaFdez/2022-ISO2-BC2) y [Gonzalo Arévalo](https://github.com/GonzaloArevalo0/ISO2-2022-A01)) creemos conveniente dividir nuestra wiki de la siguiente manera:
  
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/25266765-457d-48b4-92f4-814aa914275f)
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/4f7d7cea-4797-49d9-9016-4b1291d83e94)
 
-Así, la wiki estará compuesta por cinco apartados con sus correspondientes subapartados: Home, Reuniones, Iteraciones, Plan de Configuración y Características de calidad.
+Así, la wiki estará compuesta por cinco apartados con sus correspondientes subapartados: **Home, Reuniones, Iteraciones, Plan de Configuración y Características de calidad**.
 
 ## 2. Entender el enunciado de prácticas
-El enunciado de la prácticas consiste en lanzar un servicio llamado *Asistencia* que requiere de una **herramienta multidispositivo cliente/servidor** de manera que la aplicación estará enfocada tanto para **dispositivos móviles**, como **aplicación de escritorio** y como **aplicación web**. Por tanto, tenemos 4 sistemas: servidor y los tres tipos de clientes.
+El enunciado de la práctica consiste en lanzar un servicio llamado *Asistencia* implementado con una **herramienta multidispositivo cliente/servidor** de manera que la aplicación estará enfocada tanto para **dispositivos móviles**, como **aplicación de escritorio** y como **aplicación web**. Por tanto, tenemos 4 sistemas: servidor y los tres tipos de clientes.
 
 El servicio gestiona la asistencia a **4 tipos de eventos**:
 - Eventos docentes
@@ -93,8 +95,8 @@ Este punto lo dejamos para el final de la reunión porque aún seguíamos sin es
 
 Se realizaron algunas pruebas de pull requests e issues en un repositorio aparte con el objetivo de entenderlas mejor. 
 
-## Finalizar la reunión recopilando conclusiones constructivas
-Al acabar la reunión, nos dimos cuenta de que habíamos empleado tiempo de la reunión de más en contar el *formato de la wiki*. 
+## 4. Finalizar la reunión recopilando conclusiones constructivas
+Al acabar la reunión, nos dimos cuenta de que habíamos empleado tiempo de la reunión de más en contar el *formato de la wiki*. Creemos que mereció la pena para organizar correctamente la información, sobre todo, de las primeras reuniones que no estábamos documentando en el repositorio (#0 y #1).
 
 En relación al *enunciado de prácticas*, fuimos más rápido debido a que, aunque las tareas fueron previamente asignadas a cada pareja, tuvimos tiempo las demás para poder realizar una lectura intensiva del mismo y contribuir al trabajo realizado por Antonio y Noelia. La propuesta preliminar mencionada nos sirvió para debatir acerca de los requisitos funcionales identificados e incluso para plantear una siguiente tarea: **identificar un número limitado de casos de uso** con el fin de reducir la complejidad del problema. Una última anotación que hicimos sobre este punto fue **el reconocimiento de los sistemas** que componen el servicio.
 

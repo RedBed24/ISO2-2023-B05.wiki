@@ -1,5 +1,5 @@
 
-# ¡Bienvenido a la wiki del grupo B05 de Ingeniería del Software 2!
+# ¡Esta es la página de bienvenida a la wiki del grupo B05 de Ingeniería del Software 2!
 El grupo B05 está formado por:
 - Marcelo Chinarro Cabrero
 - Daniel Ayuso Del Campo (Secretario)

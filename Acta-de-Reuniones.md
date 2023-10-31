@@ -103,3 +103,56 @@ En relación al *enunciado de prácticas*, fuimos más rápido debido a que, aun
 Para acabar, vimos que **debemos adaptarnos todos a GitHub** para poder ser más productivos, aunque sea poco a poco.
 
 Concluida el [30/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/4)
+
+---
+
+# Reunión #2 (31/10/2023)
+## Planificación de la reunión
+1. Identificar un número limitado de Requisitos Funcionales
+2. Mapear Requisitos Funcionales a Casos de Uso
+3. Tabla de prioridades e iteraciones
+4. Vincular Visual Paradigm Online
+5. Finalizar la reunión recopilando conclusiones constructivas
+  
+## Asistencia
+- Marcelo Chinarro Cabrero
+- Daniel Ayuso Del Campo
+- Samuel Espejo Gil
+- Noelia Díaz-Alejo Alejo
+- Antonio Campallo Gómez
+- Francisco Javier Luna Ortiz
+
+## 1. Identificar un número limitado de Requisitos Funcionales
+El trabajo de los puntos 1, 2 y 3 de esta reunión fue realizado en un [Word compartido](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/antonio_campallo_alu_uclm_es/Documents/Requisitos%20funcionales.docx?d=wd6648c8385e94dfc934a9c5e8f410f73&csf=1&web=1&e=EIBH5k) que quedará subido. Aunque en el documento tratemos todos los requisitos, somos conscientes de que debemos simplificar y hacer una selección para reducir la complejidad del proyecto. Por eso, **se han marcado en amarillo los requisitos con los que probablemente nos quedemos**. La propuesta realizada no quedará documentada porque pretendemos redactarla y tratarla más a fondo en el apartado correspondiente a la Iteración 0. Sí cabe destacar que *pretendemos escoger los requisitos de forma proporcional a la cantidad de usuarios que hay*, esto es, no elegiremos cuatro requisitos de los gestores de eventos y ninguno de los asistentes a eventos sino que seleccionaremos un poco de cada uno de los sistemas.
+
+Además de los requisitos que se especifican de forma explícita en el enunciado de prácticas, **hemos agregado más requisitos** como la necesidad de un Login (presente en todos los usuarios) y otros relacionados con los organizadores de eventos divulgativos e informativos.
+
+## 2. Mapear Requisitos Funcionales a Casos de Uso
+Una vez que analizamos e identificamos los requisitos funcionales, es conveniente mapearlos a casos de uso. **En principio, el mapeo será 1:1** (1 RF = 1 CDU), salvo en algún caso de uso en el que es posible que englobemos más de un requisito funcional.
+
+## 3. Tabla de prioridades e iteraciones
+Se ha realizado una primera tabla con **todos** los Casos de Uso, sus prioridades, su descripción y la iteración en la que se trabajarían.
+
+Sin embargo, estos tres primeros puntos tratan absolutamente todo el proyecto. ***La tarea que queda pendiente es simplificar el trabajo realizado entre todos los miembros del grupo para debatir sobre la Iteración 0.***
+
+## 4. Vincular Visual Paradigm Online
+Creamos un proyecto en Visual Paradigm Online e hicimos una retrospectiva en relación a la forma de trabajar con los proyectos en dicho programa en cursos anteriores. Tuvimos una experiencia en ISO1 donde cada cambio, ya fuera importante o irrelevante, provocaba que nos pasáramos constantemente la versión modificada. **Es decir, no teníamos un control adecuado sobre las versiones que producíamos.**
+
+No queríamos repetir lo mismo e investigamos acerca de cómo podemos vincular el Visual Paradigm para poder trabajar a la vez en el proyecto. A continuación, se detalla el proceso que seguimos para ello:
+1. Antonio creó un repositorio en Visual Paradigm Online y nos envió una invitación por el correo a todos los miembros del grupo.
+2. Desde el correo, cada miembro accede a un enlace para **activar su cuenta de Visual Paradigm Online**.
+3. En el mismo correo, aparece un **Workspace ID**. Es importante copiar ese ID para usarlo posteriormente.
+4. Abrimos VP, vamos al menú *Help* y pinchamos sobre *Switch workspace*. Elegimos el directorio donde se guardará el repositorio en local.
+5. Vamos al menú *Team* y pinchamos sobre *Select Repository*. Elegimos la opción *Existing registered user*.
+6. Introducimos el Workspace ID copiado en el paso 3 e introducimos las credenciales del paso 2. VP se reiniciará y habremos completado el proceso.
+
+## 5. Finalizar la reunión recopilando conclusiones constructivas
+Expusimos nuestras opiniones acerca del trabajo realizado en el Word compartido y pretendemos tener para la siguiente reunión la correspondiente reducción del problema. Dedicamos gran parte de la reunión a debatir acerca de algunas dudas que surgieron en relación al sistema del servidor y algunos casos de uso. En la posterior clase de laboratorio, conseguimos solucionarlas.
+
+A la hora de vincular el Visual Paradigm, colaboramos entre todos para no perder mucho tiempo en la configuración. Aún así, fue Samuel el que descubrió cómo hacerlo y nos dirigió en el proceso.
+
+---
+
+# Reunión #3 (07/11/2023)
+
+

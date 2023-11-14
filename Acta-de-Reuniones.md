@@ -153,7 +153,7 @@ A la hora de vincular el Visual Paradigm, colaboramos entre todos para no perder
 
 ---
 
-# Reunión #3 (09/11/2023)
+# Reunión #3 (10/11/2023)
 ## Planificación de la reunión
 1. Juntar las iteraciones por grupos funcionales
 2. Simplificar el trabajo de la iteración 0 
@@ -183,10 +183,62 @@ En la anterior reunión, los miembros del grupo comenzamos con la iteración 0. 
 Sin embargo, nos salían más de 20 iteraciones ya que planificamos todo el enunciado en su totalidad para otro proyecto que trata el mismo problema (Trabajo Teórico de la asignatura de Ingeniería del Software 2). Decidimos aprovechar esa situación para reducir la carga de trabajo. En este caso, **simulamos ser el equipo de desarrollo que se encarga de desarrollar las 9 primeras iteraciones**. De esta forma, el trabajo queda simplificado y ya podemos seguir trabajando en la iteración 0.
 
 ## 3. Finalizar la reunión recopilando conclusiones constructivas
-Al terminar, concluimos en que hay que terminar la iteración 0 cuanto antes y, para ello, debemos continuar modificando un [Excel compartido](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/marcelo_chinarro_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B7AE50EF2-BDED-411D-A53E-D985E6989EE7%7D&file=iteraciones_lab.xlsx&action=default&mobileredirect=true) que subimos para planificar la secuencia de iteraciones con los esfuerzos en las disciplinas (RADIT).
-
-Pretendemos subir otro Excel compartido que representará el calendario de la planificación.
+Al terminar, concluimos en que hay que terminar la iteración 0 cuanto antes y, para ello, debemos continuar modificando un [Excel compartido](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/marcelo_chinarro_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B7AE50EF2-BDED-411D-A53E-D985E6989EE7%7D&file=iteraciones_lab.xlsx&action=default&mobileredirect=true) que subimos para planificar la secuencia de iteraciones con los esfuerzos en las disciplinas (RADIT). Pretendemos usar el mismo Excel para el calendario de la planificación.
 
 ---
 # Reunión #4 (14/11/2023)
+## Planificación de la reunión
+1. Cuestiones sobre la planificación y el calendario
+2. Problemas con las estimaciones de los esfuerzos de las disciplinas
+3. Ramificación o Branching
+4. Respecto al versionado
+5. Finalizar la reunión recopilando conclusiones constructivas
+  
+## Asistencia
+- Marcelo Chinarro Cabrero
+- Daniel Ayuso Del Campo
+- Samuel Espejo Gil 
+- Noelia Díaz-Alejo Alejo
+- Antonio Campallo Gómez
+- Francisco Javier Luna Ortiz
 
+## 1. Cuestiones sobre la planificación y el calendario
+En el Excel, solo sabíamos qué iteración tratábamos pero no qué CDU. Ahora, **colocaremos la iteración junto a los CDU que trata**. Así, podemos definir mejor los esfuerzos de las disciplinas en cada iteración en función de la complejidad de los CDU que engloban.
+
+Planteamos dos formas para realizar el calendario:
+- Indicar el inicio y fin de cada iteración
+- **Indicar el inicio y fin de cada disciplina en cada iteración**. 
+
+Consideramos que la segunda forma es más adecuada si de una planificación se trata. Así sabremos para qué días deben estar acabadas las distintas disciplinas de las iteraciones.
+
+## 2. Problemas con las estimaciones de los esfuerzos de las disciplinas
+Empezamos a elaborar el calendario y no tardamos mucho en darnos cuenta de fallos graves en nuestra planificación. Inicialmente, establecimos los esfuerzos de las disciplinas como valores comprendidos entre los siguientes intervalos: 
+- Requisitos: [1, 5]
+- Análisis: [3, 9]
+- Diseño: [5, 50]
+- Implementación: [10, 70]
+- Pruebas: [1, 10]
+
+**Pero fue una mala decisión**. La fecha límite para finalizar el proyecto es el 29 de diciembre y nosotros pusimos *cifras exageradas para el tiempo que tenemos*. Teniendo en cuenta que la jornada laboral son 8 horas y a la semana hay 5 días de trabajo, es imposible llegar a tiempo. De hecho, con las estimaciones iniciales nos daría tiempo a realizar una iteración y media de nuestro proyecto.
+
+Realmente, los proyectos reales pueden durar hasta años. En nuestro caso, no podemos establecer cifras que se adecúen a un proyecto real. La conclusión que sacamos es que, al igual que redujimos la complejidad del proyecto en la reunión anterior, **debemos reducir los esfuerzos de las disciplinas.** Si empezamos el 20 de noviembre la primera iteración tendríamos exactamente 6 semanas de trabajo. Ahora, las **horas totales máximas de cada iteración** no deben superar las siguientes cantidades:
+- Las 3 iteraciones más prioritarias: [24, 32] -> Como máximo 4 días por iteración
+- Las otras 6 iteraciones: [1, 24] -> Como máximo 3 días por iteración
+
+De esta forma, **en la planificación menos optimista llegaríamos justo al 29/12/2023**. En ella, habría 3 iteraciones de 4 días y 6 iteraciones de 3 días. Haciendo cálculos desde el 20/11/2023: *3 x 4 + 6 x 3 = 30* = días de trabajo que nos quedan.
+
+## 3. Ramificación o Branching
+Hablamos un poco de Gestión de Configuración, concretamente de Branching y Versioning. 
+
+En relación al Branching, creemos que de momento lo mejor es crear las siguientes ramas:
+- Master o rama de producción
+- Hotfixes para errores urgentes 
+- Develop o rama de desarrollo
+- Releases o ramas de pre - producción
+- Features o ramas de características: *una rama feature por iteración*.
+
+## 4. Respecto al versionado
+Hemos pensado en diversas cuestiones respecto al versionado: determinar en la secuencia de iteraciones cuándo vamos a obtener las versiones alpha, beta y final y cómo vamos a ir aumentando sobre todo el minor (Major.Minor.Patch) según realicemos las iteraciones de la planificación.
+
+## 5. Finalizar la reunión recopilando conclusiones constructivas
+Fue un error grave lo mencionado acerca de los esfuerzos de las disciplinas en la secuencia de iteraciones, pero supimos identificarlo y ahora sí podemos trabajar en el calendario para tenerlo la semana que viene. Así, podremos estimar los datos globales de la planificación (esfuerzo, coste, duración y fecha final) y concluir la it0 para la siguiente semana comenzar con la it1.

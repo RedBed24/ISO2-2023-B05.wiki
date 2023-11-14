@@ -41,7 +41,7 @@ Los pasos para abordar un proyecto mediante el Proceso Unificado de Desarrollo s
 - **RF12.** ***Gestión de Encuestas***
     - Administra el lanzamiento y recopilación de encuestas de calidad para eventos.
 
-# 2. Vinculación de los Requisitos Funcionales escogidos a Casos de Uso
+# 2. Vinculación de los Requisitos escogidos a Casos de Uso
 
 La nomenclatura de los casos de uso está relacionada con su correspondiente actor:
 

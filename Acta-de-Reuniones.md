@@ -153,6 +153,40 @@ A la hora de vincular el Visual Paradigm, colaboramos entre todos para no perder
 
 ---
 
-# Reunión #3 (07/11/2023)
+# Reunión #3 (09/11/2023)
+## Planificación de la reunión
+1. Juntar las iteraciones por grupos funcionales
+2. Simplificar el trabajo de la iteración 0 
+3. Finalizar la reunión recopilando conclusiones constructivas
+  
+## Asistencia
+Esta reunión coincidió con la semana de Santa Tecla. Debido al horario de las actividades culturales y al no haber laboratorio, se realizó el jueves en lugar del martes. Además, algunos de los integrantes no pudieron asistir presencialmente al estar en sus respectivos pueblos pero aún así se conectaron de forma telemática. No tuvimos dificultades al llevar a cabo la reunión más allá de la conexión en algún momento puntual.
+- Marcelo Chinarro Cabrero (online)
+- Daniel Ayuso Del Campo
+- Samuel Espejo Gil 
+- Noelia Díaz-Alejo Alejo (online)
+- Antonio Campallo Gómez
+- Francisco Javier Luna Ortiz
 
+## 1. Juntar las iteraciones por grupos funcionales
+Nuestra aplicación requiere de una herramienta multidispositivo cliente/servidor. Hemos observado que los Casos de Uso (CDU) también tienen que implementarse en el servidor además de trabajarlos en el cliente en cuestión (organizadores, gestores, etc), es decir, los CDU en los diagramas tienen como actores al servidor y al usuario correspondiente. 
+
+Los grupos funcionales agrupan características relacionadas de los sistemas para desarrollarlas en paralelo. Nos permiten incluir varios requisitos en la misma iteración y, así, reducir el número de iteraciones. 
+
+Por ejemplo, la Gestión de Encuestas está relacionada con los organizadores de eventos docentes, informativos y divulgativos. El servidor también se ve involucrado en este CDU, entonces podemos definir una iteración que incluya el CDU de uno de los organizadores de eventos (docentes o informativos/divulgativos) y el CDU del servidor, en lugar de definir dos. Así, agrupamos en grupos funcionales las iteraciones que teníamos.
+
+## 2. Simplificar el trabajo de la iteración 0
+En la anterior reunión, los miembros del grupo comenzamos con la iteración 0. De la siguiente imagen, **realizamos los 6 primeros puntos y parte del séptimo**:
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/741837eb-580d-4f0a-ad30-1af9b165bf6b)
+
+Sin embargo, nos salían más de 20 iteraciones ya que planificamos todo el enunciado en su totalidad para otro proyecto que trata el mismo problema (Trabajo Teórico de la asignatura de Ingeniería del Software 2). Decidimos aprovechar esa situación para reducir la carga de trabajo. En este caso, **simulamos ser el equipo de desarrollo que se encarga de desarrollar las 9 primeras iteraciones**. De esta forma, el trabajo queda simplificado y ya podemos seguir trabajando en la iteración 0.
+
+## 3. Finalizar la reunión recopilando conclusiones constructivas
+Al terminar, concluimos en que hay que terminar la iteración 0 cuanto antes y, para ello, debemos continuar modificando un [Excel compartido](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/marcelo_chinarro_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B7AE50EF2-BDED-411D-A53E-D985E6989EE7%7D&file=iteraciones_lab.xlsx&action=default&mobileredirect=true) que subimos para planificar la secuencia de iteraciones con los esfuerzos en las disciplinas (RADIT).
+
+Pretendemos subir otro Excel compartido que representará el calendario de la planificación.
+
+---
+# Reunión #4 (14/11/2023)
 

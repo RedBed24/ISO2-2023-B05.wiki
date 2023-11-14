@@ -203,11 +203,11 @@ Al terminar, concluimos en que hay que terminar la iteración 0 cuanto antes y, 
 - Francisco Javier Luna Ortiz
 
 ## 1. Cuestiones sobre la planificación y el calendario
-En el Excel, solo sabíamos qué iteración tratábamos pero no qué CDU. Ahora, **colocaremos la iteración junto a los CDU que trata**. Así, podemos definir mejor los esfuerzos de las disciplinas en cada iteración en función de la complejidad de los CDU que engloban.
+En el Excel, solo sabíamos qué iteración tratábamos pero no qué CDU. Ahora, **colocaremos la iteración y, al lado, los CDU que trata**. Así, podemos definir mejor los esfuerzos de las disciplinas en cada iteración en función de la complejidad de los CDU que engloban.
 
 Planteamos dos formas para realizar el calendario:
 - Indicar el inicio y fin de cada iteración
-- **Indicar el inicio y fin de cada disciplina en cada iteración**. 
+- **Indicar el inicio y fin de cada disciplina en cada iteración**
 
 Consideramos que la segunda forma es más adecuada si de una planificación se trata. Así sabremos para qué días deben estar acabadas las distintas disciplinas de las iteraciones.
 
@@ -219,7 +219,7 @@ Empezamos a elaborar el calendario y no tardamos mucho en darnos cuenta de fallo
 - Implementación: [10, 70]
 - Pruebas: [1, 10]
 
-**Pero fue una mala decisión**. La fecha límite para finalizar el proyecto es el 29 de diciembre y nosotros pusimos *cifras exageradas para el tiempo que tenemos*. Teniendo en cuenta que la jornada laboral son 8 horas y a la semana hay 5 días de trabajo, es imposible llegar a tiempo. De hecho, con las estimaciones iniciales nos daría tiempo a realizar una iteración y media de nuestro proyecto.
+**Pero fue una mala decisión**. La fecha límite para finalizar el proyecto es el 29 de diciembre y nosotros pusimos *cifras exageradamente grandes para el tiempo que tenemos*. Teniendo en cuenta que la jornada laboral son 8 horas y a la semana hay 5 días de trabajo, es imposible llegar a tiempo. De hecho, con las estimaciones iniciales nos daría tiempo a realizar una iteración y media de nuestro proyecto.
 
 Realmente, los proyectos reales pueden durar hasta años. En nuestro caso, no podemos establecer cifras que se adecúen a un proyecto real. La conclusión que sacamos es que, al igual que redujimos la complejidad del proyecto en la reunión anterior, **debemos reducir los esfuerzos de las disciplinas.** Si empezamos el 20 de noviembre la primera iteración tendríamos exactamente 6 semanas de trabajo. Ahora, las **horas totales máximas de cada iteración** no deben superar las siguientes cantidades:
 - Las 3 iteraciones más prioritarias: [24, 32] -> Como máximo 4 días por iteración
@@ -228,9 +228,7 @@ Realmente, los proyectos reales pueden durar hasta años. En nuestro caso, no po
 De esta forma, **en la planificación menos optimista llegaríamos justo al 29/12/2023**. En ella, habría 3 iteraciones de 4 días y 6 iteraciones de 3 días. Haciendo cálculos desde el 20/11/2023: *3 x 4 + 6 x 3 = 30* = días de trabajo que nos quedan.
 
 ## 3. Ramificación o Branching
-Hablamos un poco de Gestión de Configuración, concretamente de Branching y Versioning. 
-
-En relación al Branching, creemos que de momento lo mejor es crear las siguientes ramas:
+Hablamos un poco de Gestión de Configuración. En relación al Branching, creemos que de momento lo mejor es crear las siguientes ramas:
 - Master o rama de producción
 - Hotfixes para errores urgentes 
 - Develop o rama de desarrollo
@@ -241,4 +239,4 @@ En relación al Branching, creemos que de momento lo mejor es crear las siguient
 Hemos pensado en diversas cuestiones respecto al versionado: determinar en la secuencia de iteraciones cuándo vamos a obtener las versiones alpha, beta y final y cómo vamos a ir aumentando sobre todo el minor (Major.Minor.Patch) según realicemos las iteraciones de la planificación.
 
 ## 5. Finalizar la reunión recopilando conclusiones constructivas
-Fue un error grave lo mencionado acerca de los esfuerzos de las disciplinas en la secuencia de iteraciones, pero supimos identificarlo y ahora sí podemos trabajar en el calendario para tenerlo la semana que viene. Así, podremos estimar los datos globales de la planificación (esfuerzo, coste, duración y fecha final) y concluir la it0 para la siguiente semana comenzar con la it1.
+Fue un error grave lo mencionado acerca de los esfuerzos de las disciplinas en la secuencia de iteraciones, pero supimos identificarlo y ahora sí podemos trabajar en el calendario para tenerlo la semana que viene. Así, podremos estimar los datos globales de la planificación (esfuerzo, coste, duración y fecha final) y concluir la it0.

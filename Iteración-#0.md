@@ -101,8 +101,8 @@ Se han usado **grupos funcionales** en las iteraciones 2, 3 y 6.
 [Excel Planificación](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/marcelo_chinarro_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B7AE50EF2-BDED-411D-A53E-D985E6989EE7%7D&file=iteraciones_lab.xlsx&action=default&mobileredirect=true)
 
 # 7. Estimación del esfuerzo, duración y coste del proyecto
-- Esfuerzo total: **239 horas de trabajo**
-- Coste total: **11580 €**
+- Esfuerzo total: **Falta por definir**
+- Coste total: **Falta por definir**
 - Duración total: **30 días**
 - Fecha de finalización del proyecto: **29/12/2023**
 

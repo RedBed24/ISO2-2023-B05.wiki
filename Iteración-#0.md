@@ -110,14 +110,14 @@ Se han usado **grupos funcionales** en las iteraciones 2, 3 y 6.
 Es momento de comenzar el proyecto siguiendo la planificación establecida. 
 
 Hemos realizado dos calendarios:
-- Calendario de entrega de iteraciones.
+- ***Calendario de entrega de iteraciones***
  
 ![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/1a4db2bd-0ceb-4fd5-a6af-b20a48adb0b5)
 
-- Calendario de entrega de disciplinas de cada iteración.
+- ***Calendario de entrega de disciplinas de cada iteración***
 
 ![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/4ddf6070-4c0c-4d93-adb4-201d9539a7e5)
 
-En un proyecto real, se debería respetar en su totalidad el calendario de las disciplinas. Sin embargo, esto es una simulación y, aunque intentaremos respetarlo, el que seguiremos seriamente será el calendario de las iteraciones.
+*En un proyecto real, se debería respetar en su totalidad el calendario de las disciplinas*. Sin embargo, esto es una simulación y, aunque intentaremos respetarlo, el que seguiremos seriamente será el **calendario de las iteraciones**.
 
 Ante imprevistos y fallos de planificación, actuaremos como consideremos para solucionarlos de la mejor forma posible. Todos esos posibles acontecimientos quedarán registrados en la wiki en caso de que se den.

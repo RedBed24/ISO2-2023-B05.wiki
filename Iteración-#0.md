@@ -101,12 +101,23 @@ Se han usado **grupos funcionales** en las iteraciones 2, 3 y 6.
 [Excel Planificación](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/marcelo_chinarro_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B7AE50EF2-BDED-411D-A53E-D985E6989EE7%7D&file=iteraciones_lab.xlsx&action=default&mobileredirect=true)
 
 # 7. Estimación del esfuerzo, duración y coste del proyecto
-- Esfuerzo total: **Falta por definir**
-- Coste total: **Falta por definir**
+- Esfuerzo total: **453 horas**
+- Coste total: **21950 €**
 - Duración total: **30 días**
 - Fecha de finalización del proyecto: **29/12/2023**
 
 # 8. Simular el Proceso Software de la empresa
 Es momento de comenzar el proyecto siguiendo la planificación establecida. 
+
+Hemos realizado dos calendarios:
+- Calendario de entrega de iteraciones.
+ 
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/1a4db2bd-0ceb-4fd5-a6af-b20a48adb0b5)
+
+- Calendario de entrega de disciplinas de cada iteración.
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/4ddf6070-4c0c-4d93-adb4-201d9539a7e5)
+
+En un proyecto real, se debería respetar en su totalidad el calendario de las disciplinas. Sin embargo, esto es una simulación y, aunque intentaremos respetarlo, el que seguiremos seriamente será el calendario de las iteraciones.
 
 Ante imprevistos y fallos de planificación, actuaremos como consideremos para solucionarlos de la mejor forma posible. Todos esos posibles acontecimientos quedarán registrados en la wiki en caso de que se den.

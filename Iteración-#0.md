@@ -104,7 +104,7 @@ Se han usado **grupos funcionales** en las iteraciones 2, 3 y 6.
 - Esfuerzo total: **453 horas**
 - Coste total: **21950 €**
 - Duración total: **30 días**
-- Fecha de finalización del proyecto: **29/12/2023**
+- Fecha de finalización del proyecto: **04/01/2024**
 
 # 8. Simular el Proceso Software de la empresa
 Es momento de comenzar el proyecto siguiendo la planificación establecida. 

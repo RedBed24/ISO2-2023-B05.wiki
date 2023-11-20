@@ -2,7 +2,8 @@
 ![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/95bd029a-2400-4660-b025-c4bf1f7b673b)
 
 # Requisitos
-Realizado por Antonio y Noelia (20/11/2023)
+Realizado por Antonio y Noelia (20/11/2023).
+
 Se han capturado los requisitos para la iteración y se han añadido como el flujo de eventos del caso de uso.
 
 ![Flujo principal](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/1ab00c43-ee05-4671-af5a-9342b7990754)

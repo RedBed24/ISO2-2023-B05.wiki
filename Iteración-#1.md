@@ -15,11 +15,14 @@ Realizado por Antonio y Noelia (20/11/2023).
 
 Se ha creado el siguiente Diagrama de Clases de Análisis con las siguientes clases:
 
-IOrganizadorDocente, clase encargada de la creación de eventos.
+* **IOrganizadorDocente**: clase encargada de la creación de eventos.
 
-Control Eventos, clase de control para las diferentes tareas relacionadas los eventos.
+* **Control Eventos**: clase de control para las diferentes tareas relacionadas los eventos.
 
-Evento, datos del evento presencial u online.
+* **Evento**: datos del evento presencial u online.
+
+![Modelo de análisis it 1](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/ec6ac4a1-b747-4d87-9874-5216af8b0ce1)
+
 
 # Diseño
 safasd

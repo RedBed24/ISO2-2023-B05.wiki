@@ -11,7 +11,15 @@ Se han capturado los requisitos para la iteración y se han añadido como el flu
 ![Flujo alternativo](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/8e0b5b1e-0e66-4fa2-b276-7287ffd28f91)
 
 # Análisis
-asfdsa
+Realizado por Antonio y Noelia (20/11/2023).
+
+Se ha creado el siguiente Diagrama de Clases de Análisis con las siguientes clases:
+
+IOrganizadorDocente, clase encargada de la creación de eventos.
+
+Control Eventos, clase de control para las diferentes tareas relacionadas los eventos.
+
+Evento, datos del evento presencial u online.
 
 # Diseño
 safasd

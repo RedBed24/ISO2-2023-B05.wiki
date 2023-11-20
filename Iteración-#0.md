@@ -109,7 +109,12 @@ Se han usado **grupos funcionales** en las iteraciones 2, 3 y 6.
 # 8. Simular el Proceso Software de la empresa
 Es momento de comenzar el proyecto siguiendo la planificación establecida. 
 
-Hemos realizado dos calendarios:
+Hemos realizado los siguientes **supuestos**:
+- La jornada laboral son 8 horas de lunes a viernes.
+- No se trabaja los días festivos: ni 6, 8 y 25 de diciembre ni 1 de enero.
+- El horario de trabajo son 5 horas por la mañana y 3 por la tarde.
+
+A partir de los supuestos, construimos dos calendarios:
 - ***Calendario de entrega de iteraciones***
  
 ![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/1a4db2bd-0ceb-4fd5-a6af-b20a48adb0b5)

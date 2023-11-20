@@ -5,7 +5,7 @@
 Realizado por Antonio y Noelia (20/11/2023)
 Se han capturado los requisitos para la iteración y se han añadido como el flujo de eventos del caso de uso.
 
-![Flujo principal](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/1ab00c43-ee05-4671-af5a-9342b7990754))
+![Flujo principal](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/1ab00c43-ee05-4671-af5a-9342b7990754)
 
 ![Flujo alternativo](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/8e0b5b1e-0e66-4fa2-b276-7287ffd28f91)
 

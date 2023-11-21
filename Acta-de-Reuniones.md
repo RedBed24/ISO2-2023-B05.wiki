@@ -240,3 +240,58 @@ Hemos pensado en diversas cuestiones respecto al versionado: determinar en la se
 
 ## 5. Finalizar la reunión recopilando conclusiones constructivas
 Fue un error grave lo mencionado acerca de los esfuerzos de las disciplinas en la secuencia de iteraciones, pero supimos identificarlo y ahora sí podemos trabajar en el calendario para tenerlo la semana que viene. Así, podremos estimar los datos globales de la planificación (esfuerzo, coste, duración y fecha final) y concluir la it0.
+
+---
+# Reunión #5 (21/11/2023)
+## Planificación de la reunión
+1. Sobre Maven y JUnit
+2. Más sobre Gestión de Configuración
+3. Características de calidad tratadas
+4. Primeros cambios inesperados en la planificación realizada
+5. Finalizar la reunión recopilando conclusiones constructivas
+  
+## Asistencia
+- Daniel Ayuso Del Campo
+- Samuel Espejo Gil 
+- Noelia Díaz-Alejo Alejo
+- Antonio Campallo Gómez
+- Francisco Javier Luna Ortiz
+
+Marcelo Chinarro Cabrero se encontraba enfermo y no pudo asistir a la reunión.
+
+## 1. Sobre Maven y JUnit
+Después de haber investigado acerca de Maven y JUnit la semana anterior, sacamos como primer tema las versiones que íbamos a usar de ambas. Aprovechamos para hablar, además, de las versiones de las herramientas que usaremos en el proyecto. Las herramientas usadas y sus versiones se pueden ver en la [página principal de nuestra wiki.](https://github.com/RedBed24/ISO2-2023-B05/wiki)
+
+El versionado de las herramientas nos llevó a reflexionar y a revisar la Gestión de Configuración de nuestro proyecto para definirla en su totalidad.
+
+## 2. Más sobre Gestión de Configuración
+Quisimos aclarar en qué momentos obtendríamos cada una de las releases: alpha, beta y final. En principio será así:
+- *Alpha:* la integración de las versiones de los distintos sistemas excepto el sistema relacionado con los asistentes a eventos, es decir, el sistema en conjunto hasta la it6 incluida.
+- *Beta:* el cumplimiento de todas las iteraciones del proyecto y la integración de los componentes.
+- *Final:* sistema resultante al transcurrir el periodo de garantía.
+
+En la siguiente imagen, se muestra lo que incorpora cada una de las releases: 
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/095b9029-a74d-42b9-879d-4c3e454fce66)
+
+NO ACABADO
+
+## 3. Características de calidad tratadas
+Aprovechamos la reunión para decidir en qué tres características de calidad se centrará nuestro sistema. En principio, estas serán:
+- *Adecuación Funcional:* completitud, corrección y persistencia funcional.
+- *Mantenibilidad:* modularidad, reusabilidad, analizabilidad y capacidad de ser modificado y de ser probado.
+- *Fiabilidad:* madurez, disponibilidad, tolerancia a fallos y capacidad de recuperación.
+
+La documentación acerca de cada una de las características quedará guardada en [la página correspondiente.](https://github.com/RedBed24/ISO2-2023-B05/wiki/Caracter%C3%ADsticas-de-calidad)
+
+## 4. Primeros cambios inesperados en la planificación realizada
+NO ACABADO
+Branching
+- Master o rama de producción
+- Hotfixes para errores urgentes 
+- Develop o rama de desarrollo
+- Releases o ramas de pre - producción
+- Features o ramas de características: *una rama feature por iteración*.
+
+## 5. Finalizar la reunión recopilando conclusiones constructivas
+NO ACABADO

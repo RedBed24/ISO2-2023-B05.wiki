@@ -265,16 +265,16 @@ Después de haber investigado acerca de Maven y JUnit la semana anterior, sacamo
 El versionado de las herramientas nos llevó a reflexionar y a revisar la Gestión de Configuración de nuestro proyecto para definirla en su totalidad.
 
 ## 2. Más sobre Gestión de Configuración
-Quisimos aclarar en qué momentos obtendríamos cada una de las releases: alpha, beta y final. En principio será así:
+Quisimos aclarar en qué momentos obtendríamos cada una de las **releases**: alpha, beta y final. En principio será así:
 - *Alpha:* la integración de las versiones de los distintos sistemas excepto el sistema relacionado con los asistentes a eventos, es decir, el sistema en conjunto hasta la it6 incluida.
-- *Beta:* el cumplimiento de todas las iteraciones del proyecto y la integración de los componentes.
-- *Final:* sistema resultante al transcurrir el periodo de garantía.
+- *Beta:* la corrección de los defectos de la versión alpha, el cumplimiento de las iteraciones restantes y la integración de los componentes.
+- *Final:* el sistema resultante al transcurrir el periodo de garantía.
 
 En la siguiente imagen, se muestra lo que incorpora cada una de las releases: 
 
 ![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/095b9029-a74d-42b9-879d-4c3e454fce66)
 
-NO ACABADO
+También hablamos del **versionado**. En esta reunión, tuvimos claro que cada componente evolucionaría de forma diferente según las versiones que se produzcan de dicho componente. Sin embargo, en muchas otras partes como la ramificación no y después de la clase de laboratorio de ese día nos daríamos cuenta a posteriori. Lo que acordamos del versionado en la reunión es *apuntar cómo iría evolucionado la versión minor en cada uno de los sistemas*.
 
 ## 3. Características de calidad tratadas
 Aprovechamos la reunión para decidir en qué tres características de calidad se centrará nuestro sistema. En principio, estas serán:
@@ -285,13 +285,20 @@ Aprovechamos la reunión para decidir en qué tres características de calidad s
 La documentación acerca de cada una de las características quedará guardada en [la página correspondiente.](https://github.com/RedBed24/ISO2-2023-B05/wiki/Caracter%C3%ADsticas-de-calidad)
 
 ## 4. Primeros cambios inesperados en la planificación realizada
-NO ACABADO
-Branching
-- Master o rama de producción
-- Hotfixes para errores urgentes 
-- Develop o rama de desarrollo
-- Releases o ramas de pre - producción
-- Features o ramas de características: *una rama feature por iteración*.
+En la reunión posterior al laboratorio tuvimos claro que debíamos rehacer la planificación de nuevo. Ismael revisó los proyectos de los diferentes grupos de desarrollo y dio bastante pautas para que reflexionáramos sobre nuestro trabajo.
+
+Las principales son:
+- **Diferentes sistemas e identificación de componentes.** Debemos tener claro que **no estamos desarrollando un solo sistema, sino varios**. No anotar en las iteraciones qué casos de uso se desarrollan y de qué sistemas es un grave error porque no tenemos trazabilidad ni control sobre las versiones que generamos de cada uno de los componentes. De hecho, **identificar o proyectar qué componentes habrá** también es una labor importante para planificar.
+
+- **Ramificación. No podemos hacer ramas de características por iteraciones. Lo ideal es hacer una rama por sistema a desarrollar y las ramas de características se abrirán a partir de estas** indicando qué casos de uso tratarán. Si tenemos una rama para la it1, no sabemos qué casos de uso de qué sistemas estaremos trabajando en ese periodo de tiempo, es decir, de nuevo no habrá trazabilidad.
+
+- **Estimaciones optimistas.** En nuestra primera planificación, las iteraciones duraban alrededor de 4 días. Si fuera un proyecto real, es probable que esto fuera nuestro trabajo y nos resultaría más sencillo seguirlo. Sin embargo, **estamos haciendo una simulación y, como estudiantes que somos, no podemos permitirnos cumplir estrictamente una planificación con iteraciones tan rápidas.** De momento, hay dos soluciones: reducir el número de iteraciones o abarcar todas las iteraciones y cumplir con las que se puedan hasta la fecha de entrega. En ambas, las iteraciones durarán una semana.
+
+- **Calendarios mejorables.** Obviamente, **el anterior punto afecta directamente a los calendarios.** Pero, además, **en nuestros calendarios solo indicábamos las iteraciones sin saber de forma visual qué casos de uso tratábamos.** Para ello, teníamos que ir a la wiki y mirar a qué casos de uso corresponden qué iteraciones. Podemos mejorar los calendarios para que de un vistazo se comprendan mejor y no surjan dudas.
+
+- **Dudas sobre Visual Paradigm.** Surgieron problemas a la hora de subir al repositorio de GitHub los archivos .vpp correspondientes, se resolvieron cuestiones sobre los diagramas de casos de uso y se aprendieron otras funcionalidades de Visual Paradigm como generar documentación desde ahí.
 
 ## 5. Finalizar la reunión recopilando conclusiones constructivas
-NO ACABADO
+Honestamente, nos preocupamos bastante teniendo en cuenta que la entrega de gran parte de la planificación la debíamos "reciclar" para el Trabajo Teórico. Somos conscientes de que quizás no fuimos precavidos con la planificación realizada, pero desconocemos aún cómo hacerlo correctamente.
+
+Por eso, intentaremos no agobiarnos y ser colaborativos aunque el tiempo ya nos esté pisando los talones.

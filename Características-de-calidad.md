@@ -10,6 +10,8 @@ Capacidad del producto software para proporcionar funciones que satisfacen las n
 • Adecuación funcional. Capacidad del producto software para proporcionar un conjunto apropiado de funciones para tareas y objetivos de usuario especificados.  
 
 
+
+
 ## Fiabilidad
 Capacidad del software para realizar sus funciones de manera consistente y precisa, sin fallos o errores inesperados. La fiabilidad es una característica crucial que se tiene mucho en cuenta en nuestro proyecto, ya que impacta directamente en la experiencia del usuario y en la efectividad del software en cumplir con sus objetivos. La fiabilidad se basa en:
 

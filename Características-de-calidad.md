@@ -29,4 +29,20 @@ Capacidad del software para realizar sus funciones de manera consistente y preci
 
 • Capacidad de recuperación. Capacidad del producto software para recuperar los datos directamente afectados y reestablecer el estado deseado del sistema en caso de interrupción o fallo.  
 
+¿Cómo se va a lograr adecuación funcional a lo largo del proyecto?   
+Conseguir fiabilidad en un proyecto de software es crucial para asegurar que el sistema funcione de manera consistente y sin fallos. Nos basamos en los siguientes aspectos para lograr proyectos de alta fiabilidad:  
+
+- Requisitos claros y bien definidos.  
+
+- Planificación y gestión de proyecto.  
+
+- Diseño bien definido y robusto.  
+
+- Pruebas exhaustivas. Implementa pruebas unitarias, de integración y de sistema de manera rigurosa. Automatiza las pruebas siempre que sea posible para garantizar una cobertura constante.  
+
+- Documentación completa.  
+
+- Gestión de cambios. Utiliza un sistema de control de versiones para rastrear los cambios en el código fuente. Documenta y gestiona los cambios de manera efectiva para evitar conflictos y sorpresas.
+
+
 

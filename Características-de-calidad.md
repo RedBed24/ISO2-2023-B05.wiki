@@ -7,7 +7,13 @@ Capacidad del producto software para proporcionar funciones que satisfacen las n
 
 • Corrección funcional. Capacidad del producto o sistema para proveer resultados correctos con el nivel de precisión requerido. 
  
-• Adecuación funcional. Capacidad del producto software para proporcionar un conjunto apropiado de funciones para tareas y objetivos de usuario especificados.  
+• Adecuación funcional. Capacidad del producto software para proporcionar un conjunto apropiado de funciones para tareas y objetivos de usuario especificados.    
+
+¿Cómo se va a lograr adecuación funcional a lo largo del proyecto?    
+- Asignar prioridades a los distintos casos de uso. De esta manera, primero completamos las funciones de mayor prioridad, lo que facilitará la realización de aquellas con menor prioridad.
+- Realizando pruebas con alto grado de cobertura.  
+- Comprobar el funcionamiento de cada requisito independientemente y en conjunto, para ver que se cumple con las necesidades requeridas.  
+- Definir correctamente los roles y las funcionalidades que la aplicación exporta para cada uno de ellos.  
 
 
 

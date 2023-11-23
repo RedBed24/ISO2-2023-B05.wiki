@@ -43,11 +43,12 @@ Conseguir fiabilidad en un proyecto de software es crucial para asegurar que el 
 - Gestión de cambios. Utiliza un sistema de control de versiones para rastrear los cambios en el código fuente. Documenta y gestiona los cambios de manera efectiva para evitar conflictos y sorpresas.
 
 
-##Mantenibilidad
+## Mantenibilidad
 Capacidad del software para ser modificado, mejorado y corregido de manera eficiente a lo largo del tiempo. Es muy importante que un software sea mantenible ya que es lo que nos permite seguir la trazabilidad del proyecto. Al evaluar la viabilidad de ampliar un proyecto, el primer aspecto a considerar sería analizar si dicha ampliación es rentable o no. La rentabilidad de un proyecto aumenta proporcionalmente con el nivel de mantenibilidad. Cuanto más fácil sea adaptar y mejorar un proyecto, mayores serán los beneficios económicos. 
 
 ¿Cómo se va a lograr la mantenibilidad a lo largo del proyecto? 
 Para implementar la mantenibilidad en nuestro software, realizaremos los siguientes puntos: 
+
 • Creación de código fácilmente modificable. Cuando más simple sea el código, más mantenible será.  Realizaremos revisiones periodísticas del código para garantizar que sea comprensible y sencillo para otros desarrolladores. El código debe ser fácil de entender. Abordaremos los siguientes objetivos:
 
 - Modularizar el código en módulos más pequeños y manejables. Cuando tengamos que realizar alguna corrección en el código, solo sea necesario modificar el módulo afectado. Lo que reduce el riesgo de introducir errores en otras partes del código.

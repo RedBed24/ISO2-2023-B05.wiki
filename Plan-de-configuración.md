@@ -20,29 +20,39 @@ Cada versión de cada sistema se representará mediante ***Semantic Versioning**
 A continuación se detallan, las versiones de cada uno de los sistemas según el cumplimiento de las iteraciones:
 
 ### Organizadores docentes
-- ***v.0.1.0*** - Cumplida la ***it1*** - CDU.OD.01 - Apertura de eventos - RF1
-- ***v.0.2.0*** - Cumplida la ***it3*** - CDU.OD.02 - Gestión de encuestas Docentes - RF2
+|**Versión** |**Iteración** |**Caso de uso** | **Nombre** | **Requisito Funcional** |
+| :-: | :-: | :-: | :-: | :-: |
+|***v.0.1.0*** | Cumplida la ***it1*** | CDU.OD.01 | Apertura de eventos | RF1 |
+| ***v.0.2.0*** | Cumplida la ***it3*** | CDU.OD.02 | Gestión de encuestas Docentes | RF2 |
 
 ### Organizadores informativos y divulgativos
-- ***v.0.1.0*** - Cumplida la ***it2*** - CDU.OI.01 - Gestión de eventos Informativos - RF3
-- ***v.0.2.0*** - Cumplida la ***it4*** - CDU.OI.02 - Gestión de encuestas de calidad. RF4
+|**Versión** |**Iteración** |**Caso de uso** | **Nombre** | **Requisito Funcional** |
+| :-: | :-: | :-: | :-: | :-: |
+| ***v.0.1.0*** | Cumplida la ***it2*** | CDU.OI.01 | Gestión de eventos Informativos | RF3 |
+| ***v.0.2.0*** | Cumplida la ***it4*** | CDU.OI.02 | Gestión de encuestas de calidad | RF4 |
 
 ### Gestores de eventos
-- ***v.0.1.0*** - Cumplida la ***it5*** - CDU.GE.01 - Asignación de alumnos y profesores - RF5
+|**Versión** |**Iteración** |**Caso de uso** | **Nombre** | **Requisito Funcional** |
+| :-: | :-: | :-: | :-: | :-: |
+| ***v.0.1.0*** | Cumplida la ***it5*** | CDU.GE.01 | Asignación de alumnos y profesores | RF5 |
 
 ### Asistentes a eventos
-- ***v.0.1.0*** - Cumplida la ***it7*** - CDU.AE.01 - Consulta de eventos - RF6
-- ***v.0.2.0*** - Cumplida la ***it8*** - CDU.AE.02 - Registro en eventos - RF7
-- ***v.0.3.0*** - Cumplida la ***it9*** - CDU.AE.03 - Valoración de eventos - RF8
+|**Versión** |**Iteración** |**Caso de uso** | **Nombre** | **Requisito Funcional** |
+| :-: | :-: | :-: | :-: | :-: |
+| ***v.0.1.0*** | Cumplida la ***it7*** | CDU.AE.01 | Consulta de eventos | RF6 |
+| ***v.0.2.0*** | Cumplida la ***it8*** | CDU.AE.02 | Registro en eventos | RF7 |
+| ***v.0.3.0*** | Cumplida la ***it9*** | CDU.AE.03 | Valoración de eventos | RF8 |
 
 ### Servidor 
-- ***v.0.1.0*** - Cumplida la ***it1*** - CDU.SR.01 - Gestión de Eventos OD - RF9
-- ***v.0.2.0*** - Cumplida la ***it2*** - CDU.SR.02 - Gestión de Eventos OI - RF10
-- ***v.0.3.0*** - Cumplida la ***it3*** - CDU.SR.05 - Gestión de Encuestas OD - RF13
-- ***v.0.4.0*** - Cumplida la ***it4*** - CDU.SR.06 - Gestión de Encuestas OI - RF14
-- ***v.0.5.0*** - Cumplida la ***it5*** - CDU.SR.04 - Gestión de Eventos GE - RF12
-- ***v.0.6.0*** - Cumplida la ***it6*** - CDU.SR.07 - Login - RF15
-- ***v.0.7.0*** - Cumplida la ***it7*** - CDU.SR.03 - Gestión de Eventos AE - RF11
+|**Versión** |**Iteración** |**Caso de uso** | **Nombre** | **Requisito Funcional** |
+| :-: | :-: | :-: | :-: | :-: |
+| ***v.0.1.0*** | Cumplida la ***it1*** | CDU.SR.01 | Gestión de Eventos OD | RF9 |
+| ***v.0.2.0*** | Cumplida la ***it2*** | CDU.SR.02 | Gestión de Eventos OI | RF10 |
+| ***v.0.3.0*** | Cumplida la ***it3*** | CDU.SR.05 | Gestión de Encuestas OD | RF13 |
+| ***v.0.4.0*** | Cumplida la ***it4*** | CDU.SR.06 | Gestión de Encuestas OI | RF14 |
+| ***v.0.5.0*** | Cumplida la ***it5*** | CDU.SR.04 | Gestión de Eventos GE | RF12 |
+| ***v.0.6.0*** | Cumplida la ***it6*** | CDU.SR.07 | Login | RF15 |
+| ***v.0.7.0*** | Cumplida la ***it7*** | CDU.SR.03 | Gestión de Eventos AE | RF11 |
 
 Ver [Word](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B92B19DF7-7AE6-45D9-8A88-DD8D02D989A8%7D&file=ISO2%20-%20Planificaci%u00f3n%20-%20Lab.docx&action=default&mobileredirect=true) para visualización de todo junto.
 

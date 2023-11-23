@@ -80,7 +80,7 @@ Así, conseguiremos identificar fácilmente las versiones de nuestros componente
 
 En la siguiente imagen, se muestran las **interacciones** entre la **rama de desarrollo**, las **ramas de sistemas** y las **ramas de características**:
 
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/b902cfa0-1e8d-4870-acba-214009742cbd)
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/2ce43259-9147-46d4-b107-11ba1fa6baac)
 
 # Construcción del sistema
 La construcción del sistema es el proceso de creación del ejecutable del sistema completo. Con **Maven**, lograremos compilar y vincular los componentes de los sistemas de manera que conseguiremos la integración de todos los sistemas en un solo ejecutable.

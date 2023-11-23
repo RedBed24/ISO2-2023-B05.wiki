@@ -1,18 +1,83 @@
-# Mantenimiento
-asdfsda
+# Índice
+- Gestión de Cambios
+- Gestión de Versiones
+- Almacenamiento de incrementos y versionado
+- Ramificación
+- Construcción del sistema
+- Liberalización
 
-# Definición de ramas
-sdafasd
+# Gestión de Cambios
+El director abrirá **issues** según las tareas que se deban realizar y las asignará a los integrantes que deban realizarlas. A la hora de gestionar los **cambios** en los componentes del sistema, los miembros del equipo cerrarán sus correspondientes issues y realizarán los commits en las fechas indicadas en la planificación a no ser que, una vez cerrados los issues, se les indique lo contrario.
 
-# Versionado
-asdfsd
+Ante las peticiones de pull-requests, el director valorará si se deben realizar o no.
 
-# Plan de Releases
-## Alpha
-asdfdsa
+# Gestión de Versiones
+Cada versión de cada sistema se representará mediante ***Semantic Versioning***, es decir, por **X.Y.Z** siendo:
+- **X - Major**. Cambios que rompen con la compatibilidad.
+- **Y - Minor**. Cambios que amplían las funcionalidades de la aplicación.
+- **Z - Patch**. Cambios para arreglar fallos.
 
-## Beta
-adsfsda
+A continuación se detallan, las versiones de cada uno de los sistemas según el cumplimiento de las iteraciones:
 
-## Final
-asdfasd
+### Organizadores docentes
+- ***v.0.1.0*** - Cumplida la ***it1*** - CDU.OD.01 - Apertura de eventos - RF1
+- ***v.0.2.0*** - Cumplida la ***it3*** - CDU.OD.02 - Gestión de encuestas Docentes - RF2
+
+### Organizadores informativos y divulgativos
+- ***v.0.1.0*** - Cumplida la ***it2*** - CDU.OI.01 - Gestión de eventos Informativos - RF3
+- ***v.0.2.0*** - Cumplida la ***it4*** - CDU.OI.02 - Gestión de encuestas de calidad. RF4
+
+### Gestores de eventos
+- ***v.0.1.0*** - Cumplida la ***it5*** - CDU.GE.01 - Asignación de alumnos y profesores - RF5
+
+### Asistentes a eventos
+- ***v.0.1.0*** - Cumplida la ***it7*** - CDU.AE.01 - Consulta de eventos - RF6
+- ***v.0.2.0*** - Cumplida la ***it8*** - CDU.AE.02 - Registro en eventos - RF7
+- ***v.0.3.0*** - Cumplida la ***it9*** - CDU.AE.03 - Valoración de eventos - RF8
+
+### Servidor 
+- ***v.0.1.0*** - Cumplida la ***it1*** - CDU.SR.01 - Gestión de Eventos OD - RF9
+- ***v.0.2.0*** - Cumplida la ***it2*** - CDU.SR.02 - Gestión de Eventos OI - RF10
+- ***v.0.3.0*** - Cumplida la ***it3*** - CDU.SR.05 - Gestión de Encuestas OD - RF13
+- ***v.0.4.0*** - Cumplida la ***it4*** - CDU.SR.06 - Gestión de Encuestas OI - RF14
+- ***v.0.5.0*** - Cumplida la ***it5*** - CDU.SR.04 - Gestión de Eventos GE - RF12
+- ***v.0.6.0*** - Cumplida la ***it6*** - CDU.SR.07 - Login - RF15
+- ***v.0.7.0*** - Cumplida la ***it7*** - CDU.SR.03 - Gestión de Eventos AE - RF11
+
+Ver [Word](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B92B19DF7-7AE6-45D9-8A88-DD8D02D989A8%7D&file=ISO2%20-%20Planificaci%u00f3n%20-%20Lab.docx&action=default&mobileredirect=true) para visualización de todo junto.
+
+# Almacenamiento de incrementos y versionado
+**Usaremos dos repositorios** para almacenar los incrementos de las versiones: uno de **GitHub** y otro de **Visual Paradigm Online**. 
+
+Se usará la versión más reciente de un componente almacenado en el repositorio de GitHub para trabajar en la siguiente versión del mismo. La versión más reciente de un componente corresponde a aquella cuyo número de versión sea más alto. El repositorio de Visual Paradigm Online nos permite trabajar a todos directamente sobre el mismo archivo de manera que no tenemos que pasarlo al equipo por cada cambio que se realice, por mínimo que sea.
+
+Así, conseguiremos identificar fácilmente las versiones de nuestros componentes, visualizaremos los cambios rápidamente mediante el registro y conseguiremos un desarrollo independiente además de colaborativo: 
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/93132109-c766-498c-af97-16235641becd)
+
+# Ramificación
+- Una rama **master** o rama de producción
+- Una rama **hotfixes** para errores urgentes
+- Una rama **releases** o ramas de pre - producción
+- Una rama **develop** o rama de desarrollo
+- Cinco ramas **main** o ramas de sistemas que representen cada uno de los sistemas a desarrollar. **Estas ramas se abren desde la rama develop**:
+    - Una rama que represente el sistema de los organizadores docentes: **od_asistencia/main**
+    - Una rama que represente el sistema de los organizadores informativos y divulgativos: **oi_asistencia/main**
+    - Una rama que represente el sistema de los gestores de eventos: **ge_asistencia/main**
+    - Una rama que represente el sistema de los asistentes a eventos: **ae_asistencia/main**
+    - Una rama que represente el sistema del servidor: **server/main**
+- Las ramas **feature** o ramas de características **se abren desde cada uno de los sistemas que se trabajan en cada iteración**. Por ejemplo, si en la it1 se trabajan los sistemas del servidor y de los organizadores docentes, se abrirá una rama de características en server/main y otra en od_asistencia/main.
+
+En la siguiente imagen, se muestran las **interacciones** entre la **rama de desarrollo**, las **ramas de sistemas** y las **ramas de características**:
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/b902cfa0-1e8d-4870-acba-214009742cbd)
+
+# Construcción del sistema
+La construcción del sistema es el proceso de creación del ejecutable del sistema completo. Con **Maven**, lograremos compilar y vincular los componentes de los sistemas de manera que conseguiremos la integración de todos los sistemas en un solo ejecutable.
+
+# Liberalización
+El proceso de liberalización del proyecto consistirá en el lanzamiento de tres releases:
+- **Alpha** ***(v.0.6.0-alpha)***. La integración de las versiones de los distintos sistemas excepto el sistema relacionado con los asistentes a eventos, es decir, el sistema en conjunto hasta la it6 incluida.
+- **Beta** ***(v.1.0.0-beta)***. La corrección de los defectos de la versión alpha, el cumplimiento de las iteraciones restantes y la integración de los componentes.
+- **Final** ***(v.1.0.X-final)***. El sistema resultante al corregir los defectos de la versión beta y al transcurrir el periodo de garantía con el cliente.
+ 

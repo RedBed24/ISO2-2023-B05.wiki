@@ -11,7 +11,7 @@ Los pasos para abordar un proyecto mediante el Proceso Unificado de Desarrollo s
 - **RF2.** ***Gestión de Encuestas Docentes***
     - Deben poder lanzar y gestionar encuestas de calidad para que los asistentes puedan valorar los eventos.
 
-### Organizadores de eventos informativos o divulgativos 
+### Organizadores de eventos informativos y/o divulgativos 
 - **RF3.** ***Gestión de Eventos Informativos***
     - Pueden crear y gestionar eventos informativos y divulgativos, como charlas y conferencias.
 - **RF4.** ***Gestión de Encuestas de Calidad***
@@ -33,7 +33,7 @@ Los pasos para abordar un proyecto mediante el Proceso Unificado de Desarrollo s
 - **RF9.** ***Gestión de Eventos OD***
     - Administra la información de todos los eventos, su programación, asistencia y otros datos relacionados con el **organizador docente**.
 - **RF10.** ***Gestión de Eventos OI***
-    - Administra la información de todos los eventos, su programación, asistencia y otros datos relacionados con el **organizador informativo**.
+    - Administra la información de todos los eventos, su programación, asistencia y otros datos relacionados con el **organizador informativo y/o divulgativo**.
 - **RF11.** ***Gestión de Eventos AE***
     - Administra la información de todos los eventos, su programación, asistencia y otros datos relacionados con el **asistente a eventos**.
 - **RF12.** ***Gestión de Eventos GE***
@@ -54,7 +54,7 @@ Los pasos para abordar un proyecto mediante el Proceso Unificado de Desarrollo s
 |RF1 |Apertura de eventos |CDU.OD.01 |
 |RF2 |Gestión de Encuestas Docentes |CDU.OD.02 |
 
-### Organizadores de eventos informativos y divulgativos
+### Organizadores de eventos informativos y/o divulgativos
 
 |**Requisito Funcional** |**Nombre** |**Caso de uso** |
 | :-: | :-: | :-: |

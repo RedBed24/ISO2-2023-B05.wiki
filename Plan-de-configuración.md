@@ -54,7 +54,7 @@ A continuación se detallan, las versiones de cada uno de los sistemas según el
 | ***v.0.6.0*** | Cumplida la ***it6*** | CDU.SR.07 | Login | RF15 |
 | ***v.0.7.0*** | Cumplida la ***it7*** | CDU.SR.03 | Gestión de Eventos AE | RF11 |
 
-Ver [Word](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/_layouts/15/Doc.aspx?sourcedoc=%7B92B19DF7-7AE6-45D9-8A88-DD8D02D989A8%7D&file=ISO2%20-%20Planificaci%u00f3n%20-%20Lab.docx&action=default&mobileredirect=true) para visualización de todo junto.
+Ver [Planificación_Lab_Word](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/Documents/Planificaci%C3%B3n_Lab_Word.docx?d=w92b19df77ae645d98a88dd8d02d989a8&csf=1&web=1&e=2NfXHH).
 
 # Almacenamiento de incrementos y versionado
 **Usaremos dos repositorios** para almacenar los incrementos de las versiones: uno de **GitHub** y otro de **Visual Paradigm Online**. 
@@ -80,7 +80,7 @@ Así, conseguiremos identificar fácilmente las versiones de nuestros componente
 
 En la siguiente imagen, se muestran las **interacciones** entre la **rama de desarrollo**, las **ramas de sistemas** y las **ramas de características**:
 
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/2ce43259-9147-46d4-b107-11ba1fa6baac)
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/81b70290-4c2c-4377-a05b-7f559e4416d4)
 
 # Construcción del sistema
 La construcción del sistema es el proceso de creación del ejecutable del sistema completo. Con **Maven**, lograremos compilar y vincular los componentes de los sistemas de manera que conseguiremos la integración de todos los sistemas en un solo ejecutable.

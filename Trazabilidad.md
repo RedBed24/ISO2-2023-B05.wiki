@@ -1,4 +1,11 @@
 # Versionado de las aplicaciones
+|**Iteración** |**Sistema** |
+| :-: | :-: |
+|[**Alpha**]() | _v.0.6.0_ |
+|[**Beta**]() |_v.1.0.0_ |
+|[**Final**]() | _v.1.0.X_|
+
+***AÚN POR DETERMINAR***
 
 # Versiones de los archivos
 |**Archivo** |**Versión** | **Contenido** |

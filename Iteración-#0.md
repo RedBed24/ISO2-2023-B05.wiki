@@ -138,11 +138,13 @@ Hemos realizado los siguientes **supuestos**:
 - No se trabaja los días festivos: ni 6, 8 y 25 de diciembre ni 1 de enero.
 - El horario de trabajo son 5 horas por la mañana y 3 por la tarde.
 
-["Iteraciones_Lab"](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/marcelo_chinarro_alu_uclm_es/Documents/Calendario_Iteraciones_Lab.xlsx?d=w7ae50ef2bded411da53ed985e6989ee7&csf=1&web=1&e=UZXKLY) contiene la planificación de las iteraciones.
+## Archivos adjuntos
+Las diferentes versiones generadas de estos archivos quedarán registradas en [**Trazabilidad**](https://github.com/RedBed24/ISO2-2023-B05/wiki/Trazabilidad):
+- [**"Iteraciones_Lab"**](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/marcelo_chinarro_alu_uclm_es/Documents/Calendario_Iteraciones_Lab.xlsx?d=w7ae50ef2bded411da53ed985e6989ee7&csf=1&web=1&e=UZXKLY) contiene la planificación de las iteraciones.
 
-["Planificación_Lab_Excel"](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/samuel_espejo_alu_uclm_es/Documents/Planificacion_Lab_Excel.xlsx?d=w945ed3604da84831b0143068f9faf811&csf=1&web=1&e=joWMmn) contiene el calendario a seguir por la planificación.
+- [**"Planificación_Lab_Excel"**](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/samuel_espejo_alu_uclm_es/Documents/Planificacion_Lab_Excel.xlsx?d=w945ed3604da84831b0143068f9faf811&csf=1&web=1&e=joWMmn) contiene el calendario a seguir por la planificación.
 
-["Planificación_Lab_Word"](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/Documents/Planificaci%C3%B3n_Lab_Word.docx?d=w92b19df77ae645d98a88dd8d02d989a8&csf=1&web=1&e=9gAQCF) es el Word compartido que usamos para realizar poco a poco la planificación.
+- [**"Planificación_Lab_Word"**](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/Documents/Planificaci%C3%B3n_Lab_Word.docx?d=w92b19df77ae645d98a88dd8d02d989a8&csf=1&web=1&e=9gAQCF) es el Word compartido que usamos para realizar poco a poco la planificación.
 
 Ante imprevistos y fallos de planificación, actuaremos como consideremos para solucionarlos de la mejor forma posible. Todos esos posibles acontecimientos quedarán registrados en la wiki en caso de que se den.
 

@@ -5,10 +5,6 @@ Los pasos para abordar un proyecto mediante el Proceso Unificado de Desarrollo s
 
 # 1. Identificar los Requisitos Funcionales
 
-### General
-- **RF1.** ***Login***
-    - Todos los usuarios deben poder autenticarse para acceder a la aplicación.
-
 ### Organizadores de eventos docentes
 - **RF1.** ***Apertura de Eventos***
     - Deben poder abrir eventos para recoger la asistencia de los alumnos, indicando si son online o presenciales, y permitir la geolocalización y el registro mediante Bluetooth en eventos presenciales.

@@ -138,17 +138,11 @@ Hemos realizado los siguientes **supuestos**:
 - No se trabaja los días festivos: ni 6, 8 y 25 de diciembre ni 1 de enero.
 - El horario de trabajo son 5 horas por la mañana y 3 por la tarde.
 
-["Planificación_Lab"]() contiene la planificación de las iteraciones y, a partir de los supuestos, construimos dos calendarios:
+["Iteraciones_Lab"](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/marcelo_chinarro_alu_uclm_es/Documents/Calendario_Iteraciones_Lab.xlsx?d=w7ae50ef2bded411da53ed985e6989ee7&csf=1&web=1&e=UZXKLY) contiene la planificación de las iteraciones.
 
-- ***Calendario de entrega de iteraciones***. ["Calendario_Iteraciones_Lab”]()
- 
-Imagen
+["Planificación_Lab_Excel"](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/samuel_espejo_alu_uclm_es/Documents/Planificacion_Lab_Excel.xlsx?d=w945ed3604da84831b0143068f9faf811&csf=1&web=1&e=joWMmn) contiene el calendario a seguir por la planificación.
 
-- ***Calendario de entrega de disciplinas de cada iteración***. ["Calendario_Disciplinas_Lab"]() 
-
-Imagen
-
-*En un proyecto real, se debería respetar en su totalidad el calendario de las disciplinas*. Sin embargo, esto es una simulación y, aunque intentaremos respetarlo, el que seguiremos seriamente será el **calendario de las iteraciones**.
+["Planificación_Lab_Word"](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/Documents/Planificaci%C3%B3n_Lab_Word.docx?d=w92b19df77ae645d98a88dd8d02d989a8&csf=1&web=1&e=9gAQCF) es el Word compartido que usamos para realizar poco a poco la planificación.
 
 Ante imprevistos y fallos de planificación, actuaremos como consideremos para solucionarlos de la mejor forma posible. Todos esos posibles acontecimientos quedarán registrados en la wiki en caso de que se den.
 

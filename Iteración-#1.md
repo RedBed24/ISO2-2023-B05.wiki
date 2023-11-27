@@ -25,11 +25,14 @@ Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes
 
 * **Evento**: datos del evento presencial u online.
 
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/fccbd267-1794-4f1a-a23c-f00f6d9493b6)
+* **IServidor**: clase que comunica con el servidor.
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737553/7a959e58-026c-472d-94a9-98c8b70e09e1)
+
 
 ## Servidor - Gestión de Eventos OD
 
-* **ISistemaOD**: Clase que funciona como comunicación entre el sistema del organizador docente y el servidor
+* **ISistemaOD**: clase que funciona como comunicación entre el sistema del organizador docente y el servidor
 
 * **Control Eventos**: clase de control para las diferentes tareas relacionadas los eventos.
 

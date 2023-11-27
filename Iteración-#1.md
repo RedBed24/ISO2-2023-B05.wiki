@@ -15,17 +15,27 @@ Se han capturado los requisitos para la iteración y se han añadido como el flu
 
 
 # Análisis
-Realizado por Antonio y Noelia (20/11/2023).
+Realizado por Antonio y Noelia (27/11/2023).
 
-Se ha creado el siguiente Diagrama de Clases de Análisis con las siguientes clases:
-
+Se ha creado los siguientes Diagramas de Clases de Análisis con las siguientes clases:
+## Organizador Docente - Apertura de Eventos
 * **IOrganizadorDocente**: clase encargada de la creación de eventos.
 
 * **Control Eventos**: clase de control para las diferentes tareas relacionadas los eventos.
 
 * **Evento**: datos del evento presencial u online.
 
-![Modelo de análisis it 1](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/ec6ac4a1-b747-4d87-9874-5216af8b0ce1)
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/fccbd267-1794-4f1a-a23c-f00f6d9493b6)
+
+## Servidor - Gestión de Eventos OD
+
+* **ISistemaOD**: Clase que funciona como comunicación entre el sistema del organizador docente y el servidor
+
+* **Control Eventos**: clase de control para las diferentes tareas relacionadas los eventos.
+
+* **Evento**: datos del evento presencial u online.
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/e03722b0-dc2f-4e6c-8e9e-cc2024e080fd)
 
 
 # Diseño

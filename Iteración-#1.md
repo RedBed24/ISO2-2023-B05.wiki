@@ -1,14 +1,18 @@
 
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/95bd029a-2400-4660-b025-c4bf1f7b673b)
+![Iteración 1](https://github.com/RedBed24/ISO2-2023-B05/assets/114737553/7e69afb0-9e9f-4fb6-8e39-aab6a62d8569)
+
 
 # Requisitos
-Realizado por Antonio y Noelia (20/11/2023).
+Realizado por Antonio y Noelia (27/11/2023).
 
 Se han capturado los requisitos para la iteración y se han añadido como el flujo de eventos del caso de uso.
 
-![Flujo principal](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/1ab00c43-ee05-4671-af5a-9342b7990754)
+![Flujo principal OD](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/1ab00c43-ee05-4671-af5a-9342b7990754)
 
-![Flujo alternativo](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/8e0b5b1e-0e66-4fa2-b276-7287ffd28f91)
+![Flujo alternativo OD](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/8e0b5b1e-0e66-4fa2-b276-7287ffd28f91)
+
+![Flujo principal servidor](https://github.com/RedBed24/ISO2-2023-B05/assets/114737553/ad6251c9-cd48-42b2-bf6c-b86e09d9a2fb)
+
 
 # Análisis
 Realizado por Antonio y Noelia (20/11/2023).

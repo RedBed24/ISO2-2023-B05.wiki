@@ -17,7 +17,7 @@ Se han capturado los requisitos para la iteración y se han añadido como el flu
 # Análisis
 Realizado por Antonio y Noelia (27/11/2023).
 
-Se ha creado los siguientes Diagramas de Clases de Análisis con las siguientes clases:
+Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes clases:
 ## Organizador Docente - Apertura de Eventos
 * **IOrganizadorDocente**: clase encargada de la creación de eventos.
 

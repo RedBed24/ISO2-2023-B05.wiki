@@ -1,6 +1,7 @@
 
 ![Iteración 1](https://github.com/RedBed24/ISO2-2023-B05/assets/114737553/7e69afb0-9e9f-4fb6-8e39-aab6a62d8569)
 
+**Anotación**: En análisis si algún diagrama sale como fecha de última modificación el 28 de noviembre, es debido a que hicimos una reorganización de ramas en Visual Paradigm.
 
 # Requisitos
 Realizado por Antonio y Noelia (27/11/2023).

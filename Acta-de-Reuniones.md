@@ -123,7 +123,7 @@ Concluida el [30/10/2023](https://github.com/RedBed24/ISO2-2023-B05/issues/4)
 - Francisco Javier Luna Ortiz
 
 ## 1. Identificar un número limitado de Requisitos Funcionales
-El trabajo de los puntos 1, 2 y 3 de esta reunión fue realizado en un [Word compartido](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/antonio_campallo_alu_uclm_es/Documents/Requisitos%20funcionales.docx?d=wd6648c8385e94dfc934a9c5e8f410f73&csf=1&web=1&e=EIBH5k) que quedará subido. Aunque en el documento tratemos todos los requisitos, somos conscientes de que debemos simplificar y hacer una selección para reducir la complejidad del proyecto. Por eso, **se han marcado en amarillo los requisitos con los que probablemente nos quedemos**. La propuesta realizada no quedará documentada porque pretendemos redactarla y tratarla más a fondo en el apartado correspondiente a la Iteración 0. Sí cabe destacar que *pretendemos escoger los requisitos de forma proporcional a la cantidad de usuarios que hay*, esto es, no elegiremos cuatro requisitos de los gestores de eventos y ninguno de los asistentes a eventos sino que seleccionaremos un poco de cada uno de los sistemas.
+El trabajo de los puntos 1, 2 y 3 de esta reunión fue realizado en un [Word compartido](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/Documents/Planificaci%C3%B3n_Lab_Word.docx?d=w92b19df77ae645d98a88dd8d02d989a8&csf=1&web=1&e=G2fago) que quedará subido. Aunque en el documento tratemos todos los requisitos, somos conscientes de que debemos simplificar y hacer una selección para reducir la complejidad del proyecto. Por eso, **se han marcado en amarillo los requisitos con los que probablemente nos quedemos**. La propuesta realizada no quedará documentada porque pretendemos redactarla y tratarla más a fondo en el apartado correspondiente a la Iteración 0. Sí cabe destacar que *pretendemos escoger los requisitos de forma proporcional a la cantidad de usuarios que hay*, esto es, no elegiremos cuatro requisitos de los gestores de eventos y ninguno de los asistentes a eventos sino que seleccionaremos un poco de cada uno de los sistemas.
 
 Además de los requisitos que se especifican de forma explícita en el enunciado de prácticas, **hemos agregado más requisitos** como la necesidad de un Login (presente en todos los usuarios) y otros relacionados con los organizadores de eventos divulgativos e informativos.
 
@@ -302,3 +302,57 @@ Las principales son:
 Honestamente, nos preocupamos bastante teniendo en cuenta que la entrega de gran parte de la planificación la debíamos "reciclar" para el Trabajo Teórico. Somos conscientes de que quizás no fuimos precavidos con la planificación realizada, pero desconocemos aún cómo hacerlo correctamente.
 
 Por eso, intentaremos no agobiarnos y ser colaborativos aunque el tiempo ya nos esté pisando los talones.
+
+---
+# Reunión #6 (28/11/2023)
+## Planificación de la reunión
+1. Actualización de las ramas
+2. Versionado en los archivos .vpp
+3. Trazabilidad
+4. Comentarios acerca de la it1
+5. Finalizar la reunión recopilando conclusiones constructivas
+  
+## Asistencia
+- Marcelo Chinarro Cabrero
+- Daniel Ayuso Del Campo
+- Samuel Espejo Gil
+- Noelia Díaz-Alejo Alejo
+- Antonio Campallo Gómez
+- Francisco Javier Luna Ortiz
+
+## 1. Actualización de las ramas y de los archivos de la planificación
+Después de rehacer la [Planificación](https://github.com/RedBed24/ISO2-2023-B05/wiki/Iteraci%C3%B3n-%230), marcar las [Características de Calidad](https://github.com/RedBed24/ISO2-2023-B05/wiki/Caracter%C3%ADsticas-de-calidad) de nuestro sistema y tratar la [Gestión de Configuración](https://github.com/RedBed24/ISO2-2023-B05/wiki/Gesti%C3%B3n-de-Configuraci%C3%B3n), el primer punto a tratar es **la actualización de las ramas creadas y de los archivos de nuestra planificación**.
+
+Al principio del proyecto, creamos las ramas según las tareas que debíamos realizar como, por ejemplo, *prev/6-análisis-de-requisitos-y-mappeo-de-casos-de-uso*. Con el tiempo nos dimos cuenta de que tampoco podíamos crear ramas por iteración. **Eso no era Gestión de Configuración, sino aspectos temporales.** 
+
+En este punto, hablamos de **eliminar las ramas que sobran** ya que fueron creadas sin conocimiento alguno y no aportan nada, más allá de posibles confusiones.
+
+Respecto a los archivos de la planificación, 
+
+## 2. Versionado en los archivos .vpp
+En Gestión de Configuración, hablamos de crear una rama por tipo de cliente y una por servidor de manera que en el proyecto tratamos 5 sistemas (docentes, informativos, gestores, asistentes y servidor). 
+
+Además del repositorio de GitHub, disponemos de un repositorio en Visual Paradigm Online.
+
+El problema que pronto se comentará surgió a partir de las especificaciones de los diagramas VPP. En ellas, podemos indicar para cada diagrama la iteración, la fase, la prioridad... **Y la versión.**
+
+Según nuestra Gestión de Configuración, los sistemas cambian de versión según se trabajan en las iteraciones correspondientes. He aquí el problema. **Si trabajamos con todos los diagramas en conjunto en el repositorio de VPP e indicamos las versiones de los distintos diagramas según son elaborados, no podemos saber a qué sistema corresponden. Solo tenemos una única rama.** ***Por tanto, no estábamos aplicando nuestra propia Gestión de Configuración en los archivos VPP.***
+
+Ahora, se crearán 5 ramas en el repositorio de VPP: **una para cada sistema**. 
+
+Así, por ejemplo, para la *it1* se subirá un archivo denominado ***"SR v.0.1.0.vpp"*** a la rama **server/main** y otro llamado ***"OD v.0.1.0.vpp"*** a la rama **od_asistencia/main**.
+
+La nomenclatura de los archivos será: ***"Sigla que representa el sistema (SR, OD, OI, GE o AE) + Versión del diagrama para ese sistema (v.0.1.0, v.0.2.0, etc)"***
+
+Todo esto estará documentado, además, en la página de [Gestión de Configuración](https://github.com/RedBed24/ISO2-2023-B05/wiki/Gesti%C3%B3n-de-Configuraci%C3%B3n) en el apartado de *Control de Versiones*.
+
+## 3. Trazabilidad
+El anterior punto de la reunión se resume en trazabilidad en nuestro proyecto. 
+
+Empezaremos a escribir sobre la página [**Trazabilidad**](https://github.com/RedBed24/ISO2-2023-B05/wiki/Trazabilidad) para indicar en forma de tabla una **trazabilidad completa de cada uno de los sistemas en todas las iteraciones**. Y no solo eso. Esta página es esencial para conocer, además, las **versiones actuales de los archivos de nuestra planificación (Iteraciones, Calendario e It0)** y de los **releases**.
+
+## 4. Comentarios acerca de la it1
+Todo lo acontecido en la reunión surgió a partir del trabajo de los miembros que trataron las disciplinas de Requisitos y Análisis. Para el resto de la it1 será necesario tener Eclipse bien configurado junto a Maven y a JUnit. Si no, la implementación y el testing no llegarán a estar acabados en los periodos indicados en la planificación.
+
+## 5. Finalizar la reunión recopilando conclusiones constructivas
+**Al rehacer la planificación, olvidamos "cuidar" los repositorios de GitHub y de VPP y se encontraban en un estado desactualizado**. E incluso en el caso del repositorio de VPP, podríamos no habernos dado cuenta de que la Gestión de Configuración que hicimos no la estábamos aplicando, lo que acabaría ocasionando graves errores de trazabilidad en el proyecto en relación a las disciplinas de Requisitos y Análisis.

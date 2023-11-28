@@ -1,19 +1,26 @@
-# Versionado de las aplicaciones
-|**Iteración** |**Sistema** |
-| :-: | :-: |
-|[**Alpha**]() | _v.0.6.0_ |
-|[**Beta**]() |_v.1.0.0_ |
-|[**Final**]() | _v.1.0.X_|
+# Versiones actuales de las aplicaciones
+|**Iteración** |**Requisitos** | **Casos de Uso** | **Sistemas** | **Diagramas .VPP** | **Implementación** | **Pruebas** |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| **It1** | <p>RF1</p><p>RF9</p> | <p>CDU.OD.01</p><p>CDU.SR.01</p> | <p>OD v.0.1.0</p><p>SR v.0.1.0</p> | | | |
+| **It2** | <p>RF3</p><p>RF10</p> | <p>CDU.OI.01</p><p>CDU.SR.02</p> | <p>OI v.0.1.0</p><p>SR v.0.2.0</p>| | | |
+| **It3** | <p>RF2</p><p>RF13</p> | <p>CDU.OD.02</p><p>CDU.SR.05</p> | <p>OD v.0.2.0</p><p>SR v.0.3.0</p>| | | |
+| **It4** | <p>RF4</p><p>RF14</p> | <p>CDU.OI.02</p><p>CDU.SR.06</p> | <p>OI v.0.2.0</p><p>SR v.0.4.0</p>| | | |
+| **It5** | <p>RF5</p><p>RF12</p> | <p>CDU.GE.01</p><p>CDU.SR.04</p> | <p>GE v.0.1.0</p><p>SR v.0.5.0</p>| | | |
+| **It6** | <p>RF15</p> | <p>CDU.SR.07</p> | SR v.0.6.0 | | | |
+| **It7** | <p>RF6</p><p>RF11</p> | <p>CDU.AE.01</p><p>CDU.SR.03</p> | <p>AE v.0.1.0</p><p>SR v.0.7.0</p> | | | |
+| **It8** | <p>RF7</p> | <p>CDU.AE.02</p>| AE v.0.2.0| | | |
+| **It9** | <p>RF8</p> | <p>CDU.AE.03</p> | AE v.0.3.0| | | |
 
-***AÚN POR DETERMINAR***
+***Los diagramas .vpp contienen los trabajos realizados en las disciplinas de Requisitos, Análisis y Diseño.***
 
-# Versiones de los archivos
+# Versiones actuales de los archivos de la planificación
 |**Archivo** |**Versión** | **Contenido** |
 | :-: | :-: | :-: |
 |[**Iteraciones_Lab**]()| _v.1.1.0_ | Secuencia de iteraciones y esfuerzos de las disciplinas (RADIT) en cada iteración |
 |[**Planificación_Lab_Excel**]() |_v.1.0.0_ | Calendario de la planificación |
 |[**Planificación_Lab_Word**]() | _v.1.0.0_| Iteración 0 |
-# Versiones de los releases
+
+# Versiones actuales de los releases
 |**Release** |**Versión** |
 | :-: | :-: |
 |[**Alpha**]() | _v.0.6.0_ |

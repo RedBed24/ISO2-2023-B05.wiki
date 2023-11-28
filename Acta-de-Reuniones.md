@@ -306,7 +306,7 @@ Por eso, intentaremos no agobiarnos y ser colaborativos aunque el tiempo ya nos 
 ---
 # Reunión #6 (28/11/2023)
 ## Planificación de la reunión
-1. Actualización de las ramas
+1. Actualización de las ramas y de los archivos de la planificación
 2. Versionado en los archivos .vpp
 3. Trazabilidad
 4. Comentarios acerca de la it1
@@ -327,7 +327,7 @@ Al principio del proyecto, creamos las ramas según las tareas que debíamos rea
 
 En este punto, hablamos de **eliminar las ramas que sobran** ya que fueron creadas sin conocimiento alguno y no aportan nada, más allá de posibles confusiones.
 
-Respecto a los archivos de la planificación, 
+Respecto a los archivos de la planificación, actualmente se encuentran en estado actualizado los archivos [**"Iteraciones_Lab"**](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/marcelo_chinarro_alu_uclm_es/Documents/Iteraciones_Lab.xlsx?d=w7ae50ef2bded411da53ed985e6989ee7&csf=1&web=1&e=zfmw2A) y [**"Planificación_Lab_Word"**](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/Documents/Planificaci%C3%B3n_Lab_Word.docx?d=w92b19df77ae645d98a88dd8d02d989a8&csf=1&web=1&e=8xDh1j). Sin embargo, los dos calendarios quedarán obsoletos al haber actualizado la planificación mediante un calendario en Excel llamado [**"Planificación_Lab_Excel"**](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/samuel_espejo_alu_uclm_es/Documents/Planificacion_Lab_Excel.xlsx?d=w945ed3604da84831b0143068f9faf811&csf=1&web=1&e=OLsc4G).
 
 ## 2. Versionado en los archivos .vpp
 En Gestión de Configuración, hablamos de crear una rama por tipo de cliente y una por servidor de manera que en el proyecto tratamos 5 sistemas (docentes, informativos, gestores, asistentes y servidor). 
@@ -347,7 +347,7 @@ La nomenclatura de los archivos será: ***"Sigla que representa el sistema (SR, 
 Todo esto estará documentado, además, en la página de [Gestión de Configuración](https://github.com/RedBed24/ISO2-2023-B05/wiki/Gesti%C3%B3n-de-Configuraci%C3%B3n) en el apartado de *Control de Versiones*.
 
 ## 3. Trazabilidad
-El anterior punto de la reunión se resume en trazabilidad en nuestro proyecto. 
+El anterior punto de la reunión se resume en trazabilidad de nuestro proyecto. 
 
 Empezaremos a escribir sobre la página [**Trazabilidad**](https://github.com/RedBed24/ISO2-2023-B05/wiki/Trazabilidad) para indicar en forma de tabla una **trazabilidad completa de cada uno de los sistemas en todas las iteraciones**. Y no solo eso. Esta página es esencial para conocer, además, las **versiones actuales de los archivos de nuestra planificación (Iteraciones, Calendario e It0)** y de los **releases**.
 

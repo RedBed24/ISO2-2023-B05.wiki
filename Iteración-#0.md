@@ -110,7 +110,7 @@ Los pasos para abordar un proyecto mediante el Proceso Unificado de Desarrollo s
 
 # 3. 4. Tabla de prioridades e iteraciones
 
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/0cf0652e-40cf-4782-bc14-a8716ad2c624)
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/a63e5e94-d52c-45e8-b442-7213f110ffd1)
 
 Se han usado **grupos funcionales** en la realización de las iteraciones.
 

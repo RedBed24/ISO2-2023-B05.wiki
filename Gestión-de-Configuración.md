@@ -56,6 +56,19 @@ A continuación se detallan, las versiones de cada uno de los sistemas según el
 
 Ver [Planificación_Lab_Word](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/Documents/Planificaci%C3%B3n_Lab_Word.docx?d=w92b19df77ae645d98a88dd8d02d989a8&csf=1&web=1&e=2NfXHH).
 
+### Gestión de Versiones en el repositorio de Visual Paradigm Online
+Se crearán 5 ramas en el repositorio de VPP: **una para cada sistema.**
+
+La nomenclatura de los archivos será ***"Sigla v.X.Y.Z.vpp"***:
+- ***Sigla***: SR, OD, OI, GE o AE.
+- ***Versión del diagrama de cada sistema***: v.0.1.0, v.0.2.0, etc. 
+- ***.vpp***: extensión de los archivos de Visual Paradigm.
+
+Así, por ejemplo, para la **it1** se subirán:
+- Archivo denominado ***"SR v.0.1.0.vpp"*** a la rama server/main
+- Archivo llamado ***"OD v.0.1.0.vpp"*** a la rama od_asistencia/main.
+
+
 # Almacenamiento de incrementos y versionado
 **Usaremos dos repositorios** para almacenar los incrementos de las versiones: uno de **GitHub** y otro de **Visual Paradigm Online**. 
 

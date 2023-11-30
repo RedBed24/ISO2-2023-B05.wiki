@@ -59,6 +59,18 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 
 ![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114397907/0899fd08-7f29-4678-94b3-6bcaa464b65c)
 
+## Servidor - Gestión de Eventos OD
+
+- **ISistemaOD**: Clase que se encarga de recibir y analizar los paquetes recibidos y pide operaciones a ControlEventosDocentes.
+
+- **ControlEventosDocentes**: Clase de dominio encargada de realizar la operación recibida de un cliente Docente.
+
+- **EventoDocente**: Clase de dominio con los datos, constructor y métodos getter y setter de un Evento Docente.
+
+- **Presencialidad**: Enum de dominio para de distinguir los tipos de presencialidad de un Evento.
+
+![DC - Gestion Eventos Docentes de Server](https://github.com/RedBed24/ISO2-2023-B05/assets/69651116/be7604fb-ca43-4e4b-aa30-65dd28453547)
+
 # Implementación
 asdf
 

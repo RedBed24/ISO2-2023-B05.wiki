@@ -43,7 +43,7 @@ Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes
 
 
 # Diseño
-Realizado por Marcelo y Samuel (30/11/2023).
+Realizado por Marcelo y Samuel (30/11/2023).  
 *Un día más tarde de lo que debería debido al retraso con la creación de ramas en Visual Paradigm que provocó inevitablemente que nos restrasáramos nosotros también*
 
 Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes clases:

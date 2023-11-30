@@ -43,7 +43,22 @@ Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes
 
 
 # Diseño
-safasd
+Realizado por Marcelo y Samuel (30/11/2023).
+*Un día más tarde de lo que debería debido al retraso con la creación de ramas en Visual Paradigm que provocó inevitablemente que nos restrasáramos nosotros también*
+
+Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes clases:
+## Organizador Docente - Apertura de Eventos
+
+* **InterfazEventoUsuario**: clase de la capa de presentación encargada de recoger los datos necesarios para crear un objeto Evento y hacerlo.
+
+* **InterfazEventoServidor**: clase de la capa de presentación encargada de recoger el objeto Evento creado anteriormente y subirlo al Servidor.
+
+* **Evento**: clase de la capa de dominio con los datos, constructor y métodos getter y setter de un Evento.
+
+* **Presencialidad**: clase de la capa de dominio de tipo enum encargada de distinguir los tipos de presencialidad de un Evento.
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114397907/1e965cc6-355b-4aa4-8ef1-80c1cd4d47f1)
+
 
 # Implementación
 asdf

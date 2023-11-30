@@ -57,8 +57,7 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 
 * **Presencialidad**: clase de la capa de dominio de tipo enum encargada de distinguir los tipos de presencialidad de un Evento.
 
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114397907/1e965cc6-355b-4aa4-8ef1-80c1cd4d47f1)
-
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114397907/0899fd08-7f29-4678-94b3-6bcaa464b65c)
 
 # Implementación
 asdf

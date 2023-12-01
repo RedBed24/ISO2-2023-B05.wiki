@@ -98,3 +98,6 @@ Desarrollo de las pruebas:
 Hemos completado con éxito la fase de pruebas de la Iteración 1 de nuestro proyecto de desarrollo. Durante este proceso, hemos llevado a cabo pruebas para garantizar la integridad y funcionalidad del sistema recién implementado.  
 
 Las pruebas realizadas abarcaron diversos escenarios y casos de uso, abordando tanto aspectos funcionales como no funcionales. Nos complace confirmar que todas las pruebas planificadas han sido superadas con éxito, validando así la robustez y estabilidad de la implementación realizada en esta primera iteración.
+
+Tras descubrir los fallos respecto a maven, se decidió realizar los cambios en todas las ramas de cada sistema. Luego se consideró que sería mejor que no aparecieran commits en esas ramas en ese momento ya que podría hacer pensar que se trabajó en estas durante la it0.
+Por eso mismo, se restauraron, aún así, se pueden revisar los cambios en actividades, se usó `git push --force` por lo que se pueden encontrar con esta etiqueta.

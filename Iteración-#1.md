@@ -72,7 +72,20 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 ![DC - Gestion Eventos Docentes de Server](https://github.com/RedBed24/ISO2-2023-B05/assets/69651116/be7604fb-ca43-4e4b-aa30-65dd28453547)
 
 # Implementación
-asdf
+
+Se ha generado una estructura de código automáticamente con los diagramas antes mostrados.
+En esta, se ha añadido un código simple para que se puedan hacer pruebas, se pueden buscar las etiquetas `TODO:` en los comentarios.
+
+- [Rama de trabajo para el Organizador Docente](https://github.com/RedBed24/ISO2-2023-B05/tree/od_asistencia/feature/gestion_encuestas_docentes)
+- [Rama de trabajo para el Servidor](https://github.com/RedBed24/ISO2-2023-B05/tree/server/feature/gestion_encuestas_docentes)
+
+Se ha creado código redundante:
+
+1. La clase Evento
+2. El enum con el tipo de presencialidad
+
+Se deja para discusión en la siguiente reunión.
+También se considerará el crear excepciones para la creación de un Evento ya que actualmente se usa `RuntimeException` con mensajes.
 
 # Pruebas
 sdfsafd

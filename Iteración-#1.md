@@ -88,4 +88,10 @@ Se deja para discusión en la siguiente reunión.
 También se considerará el crear excepciones para la creación de un Evento ya que actualmente se usa `RuntimeException` con mensajes.
 
 # Pruebas
-sdfsafd
+
+Nos hemos retrasado en la realización de las pruebas correspondientes a la iteración 1 debido a distintos problemas generados por Maven y JUnit. Se han solventado los problemas después de 2 reuniones con los distintos integrantes del equipo de desarrollo.   
+Problemas enfrentados:  
+- Librerías JUnit.
+- Instalación y puesta en marcha de Maven. 
+
+Desarrollo de las pruebas:

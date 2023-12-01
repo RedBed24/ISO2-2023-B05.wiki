@@ -95,6 +95,6 @@ Problemas enfrentados:
 - Instalación y puesta en marcha de Maven. 
 
 Desarrollo de las pruebas:  
-Hemos completado con éxito la fase de implementación de la Iteración 1 de nuestro proyecto de desarrollo. Durante este proceso, hemos llevado a cabo pruebas exhaustivas para garantizar la integridad y funcionalidad del sistema recién implementado.  
+Hemos completado con éxito la fase de pruebas de la Iteración 1 de nuestro proyecto de desarrollo. Durante este proceso, hemos llevado a cabo pruebas para garantizar la integridad y funcionalidad del sistema recién implementado.  
 
 Las pruebas realizadas abarcaron diversos escenarios y casos de uso, abordando tanto aspectos funcionales como no funcionales. Nos complace confirmar que todas las pruebas planificadas han sido superadas con éxito, validando así la robustez y estabilidad de la implementación realizada en esta primera iteración.

@@ -12,7 +12,7 @@ Se han capturado los requisitos para la iteración y se han añadido como el flu
 
 
 # Análisis
-Realizado por Antonio y Noelia (27/11/2023).
+Realizado por Antonio y Noelia (04/12/2023).
 
 Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes clases:
 ## Organizador Informativo - Gestión de Eventos Informativos

@@ -73,6 +73,8 @@ Se han creado los siguientes Diagramas de Clases de Dominio con las siguientes c
 
 # Implementación
 
+Realizado por Marcelo y Samuel (30/11/2023).
+
 Se ha generado una estructura de código automáticamente con los diagramas antes mostrados.
 En esta, se ha añadido un código simple para que se puedan hacer pruebas, se pueden buscar las etiquetas `TODO:` en los comentarios.
 

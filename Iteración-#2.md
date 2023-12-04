@@ -12,7 +12,31 @@ Se han capturado los requisitos para la iteración y se han añadido como el flu
 
 
 # Análisis
-asdfsafd
+Realizado por Antonio y Noelia (27/11/2023).
+
+Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes clases:
+## Organizador Informativo - Gestión de Eventos Informativos
+* **IOrganizadorInformativo**: clase encargada de la creación y gestión de eventos.
+
+* **Control Eventos**: clase de control para las diferentes tareas relacionadas los eventos.
+
+* **Evento**: datos del evento presencial u online.
+
+* **IServidor**: clase que comunica con el servidor.
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737553/1fc79f2c-48cf-4f41-84b8-705be084b3c6)
+
+
+## Servidor - Gestión de eventos OI
+
+* **ISistemaOI**: clase que funciona como comunicación entre el sistema del organizador informativo y el servidor
+
+* **Control Eventos**: clase de control para las diferentes tareas relacionadas los eventos.
+
+* **Evento**: datos del evento presencial u online.
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737553/dcfb2e5b-8888-45e2-82ac-c531b7f44e12)
+
 
 # Diseño
 asdfsafd

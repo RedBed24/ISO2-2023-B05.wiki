@@ -1,6 +1,4 @@
 
-![DC - Eventos](https://github.com/RedBed24/ISO2-2023-B05/assets/69651116/8adf2279-280d-4c32-ad82-0eac2b0365b1)
-
 **Aclaración:** Sale en algún diagrama de la iteración anterior que lo hemos modificado hoy y la realidad es que no. Intentaremos tener cuidado con esto para no seguir arrastrando este fallo en futuras iteraciones.
 # Requisitos
 Realizado por Antonio y Noelia (04/12/2023).

@@ -1,4 +1,5 @@
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/8663f520-e170-4a8e-878e-1f2b940ba05d)
+
+![DC - Eventos](https://github.com/RedBed24/ISO2-2023-B05/assets/69651116/8adf2279-280d-4c32-ad82-0eac2b0365b1)
 
 **Aclaración:** Sale en algún diagrama de la iteración anterior que lo hemos modificado hoy y la realidad es que no. Intentaremos tener cuidado con esto para no seguir arrastrando este fallo en futuras iteraciones.
 # Requisitos
@@ -52,6 +53,8 @@ Se han creado los siguientes diagramas de Diseño con las siguientes clases:
 - **EventoInformativo**: Clase de dominio encargada de mantener información sobre los eventos informativos.
 - **ControlEventoInformativo**: Clase de dominio para parsear datos del usuario, validar la existencia de los datos y llevar a cabo las acciones que se requieran.
 
+![CD - OI - Gestion Eventos Informativos](https://github.com/RedBed24/ISO2-2023-B05/assets/69651116/38e7ca64-6a8a-4f52-b75e-9e4236a80f29)
+
 ## CD - SRV - Gestión Eventos Informativos
 
 - **g**:
@@ -62,6 +65,7 @@ Se han creado los siguientes diagramas de Diseño con las siguientes clases:
 Para intentar hacer una mayor reutilización de elementos, lo que ha llevado a crear un diagrama en la rama de la cual surgieron todas las otras del repositorio interno del VP.
 Este es el digrama resultante:
 
+![DC - Eventos](https://github.com/RedBed24/ISO2-2023-B05/assets/69651116/ce7614ed-4a09-46a5-a948-dd751b29fb0c)
 
 Se ha intentado llevar este commit a las otras ramas.
 Como prueba, se intentó hacer primero en la del servidor.

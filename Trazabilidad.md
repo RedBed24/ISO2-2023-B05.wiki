@@ -1,7 +1,7 @@
 # Versiones actuales de las aplicaciones
 |**Iteración** |**Requisitos** | **Casos de Uso** | **Sistemas** | **Diagramas .VPP** | **Implementación** | **Pruebas** |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| **It1** | <p>RF1</p><p>RF9</p> | <p>CDU.OD.01</p><p>CDU.SR.01</p> | <p>OD v.0.1.0</p><p>SR v.0.1.0</p> | | | |
+| **It1** | <p>RF1</p><p>RF9</p> | <p>CDU.OD.01</p><p>CDU.SR.01</p> | <p>OD v.0.1.0</p><p>SR v.0.1.0</p> | <p>[OD v.0.1.0](https://github.com/RedBed24/ISO2-2023-B05/tree/od_asistencia/feature/gestion_eventos_docentes/doc)</p><p>[SR v.0.1.0](https://github.com/RedBed24/ISO2-2023-B05/blob/server/feature/gestion_encuestas_docentes/doc/Diagramas-Servidor.vpp)</p> |<p>[OD v.0.1.1](https://github.com/RedBed24/ISO2-2023-B05/tree/od_asistencia/feature/gestion_eventos_docentes/parent-project/od_asistencia/src/main/java)</p><p>[SR v.0.1.1](https://github.com/RedBed24/ISO2-2023-B05/tree/server/feature/gestion_encuestas_docentes/parent-project/server/src/main/java)</p> | <p>[OD v.0.1.1](https://github.com/RedBed24/ISO2-2023-B05/tree/od_asistencia/feature/gestion_eventos_docentes/parent-project/od_asistencia/src/test)</p><p>[SR v.0.1.1](https://github.com/RedBed24/ISO2-2023-B05/tree/server/feature/gestion_encuestas_docentes/parent-project/server/src/test/java)</p>|
 | **It2** | <p>RF3</p><p>RF10</p> | <p>CDU.OI.01</p><p>CDU.SR.02</p> | <p>OI v.0.1.0</p><p>SR v.0.2.0</p>| | | |
 | **It3** | <p>RF2</p><p>RF13</p> | <p>CDU.OD.02</p><p>CDU.SR.05</p> | <p>OD v.0.2.0</p><p>SR v.0.3.0</p>| | | |
 | **It4** | <p>RF4</p><p>RF14</p> | <p>CDU.OI.02</p><p>CDU.SR.06</p> | <p>OI v.0.2.0</p><p>SR v.0.4.0</p>| | | |

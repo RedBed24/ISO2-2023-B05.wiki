@@ -40,10 +40,53 @@ Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes
 
 
 # Diseño
-asdfsafd
+
+Realizado por Samuel y Marcelo (7/12/2023).
+
+Se han creado los siguientes diagramas de Diseño con las siguientes clases:
+
+## CD - OI - Gestión Eventos Informativos
+
+- **IOrganizadorInformativo**: Clase de presentación que se encarga de cargar datos y asegurar que sean correctos en forma.
+- **TipoEventoInformativo**: Enumeración de dominio para distinguir entre charlas y conferencias.
+- **EventoInformativo**: Clase de dominio encargada de mantener información sobre los eventos informativos.
+- **ControlEventoInformativo**: Clase de dominio para parsear datos del usuario, validar la existencia de los datos y llevar a cabo las acciones que se requieran.
+
+## CD - SRV - Gestión Eventos Informativos
+
+- **g**:
+- **EventoInformativo**: Clase de dominio encargada de mantener información sobre los eventos informativos.
+
+## Eventos
+
+Para intentar hacer una mayor reutilización de elementos, lo que ha llevado a crear un diagrama en la rama de la cual surgieron todas las otras del repositorio interno del VP.
+Este es el digrama resultante:
+
+
+Se ha intentado llevar este commit a las otras ramas.
+Como prueba, se intentó hacer primero en la del servidor.
+Pero se han traído cambios que no estaban previstos y se ha decidido esperar a la siguiente reunión para intentar solventar este problema entre todos.
+Se puso en común previamente la idea de llevar a cabo estos cambios, pero no se estimó qué suponía.
+Por ahora, quedan la rama del servidor y la original del laboratorio editadas.
 
 # Implementación
-asfa
+
+Realizado por Samuel y Marcelo (7/12/2023).
+
+Se pueden encontrar las ramas correspondientes al desarrollo en:
+
+- [Servidor](https://github.com/RedBed24/ISO-2023-B05/tree/server/feature/gestion_eventos_informativos)
+- [Cliente Informativo](https://github.com/RedBed24/ISO-2023-B05/tree/oi_asistencia/feature/gestion_eventos_informativos)
+
+Se ha intentado hacer rutilización de paquetes mediante creación de otro proyecto maven para los eventos y sus excepciones.
+Esto a llevado a la creación de otra rama:
+
+- [Eventos](https://github.com/RedBed24/ISO-2023-B05/tree/eventos/main)
+
+Al intentar añadir este como dependencia a otros proyectos ha causado problemas ya que se debe subir a un repositorio.
+No vale el repositorio local como se pensaba.
+Tras hablar con Ismael descubrimos que se copiaría directamente el archivo .jar.
+Todo esto se discute con mayor énfasis en las reuniones.
 
 # Pruebas
 asdfasd

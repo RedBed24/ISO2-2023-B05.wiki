@@ -356,3 +356,43 @@ Todo lo acontecido en la reunión surgió a partir del trabajo de los miembros q
 
 ## 5. Finalizar la reunión recopilando conclusiones constructivas
 **Al rehacer la planificación, olvidamos "cuidar" los repositorios de GitHub y de VPP y se encontraban en un estado desactualizado**. E incluso en el caso del repositorio de VPP, podríamos no habernos dado cuenta de que la Gestión de Configuración que hicimos no la estábamos aplicando, lo que acabaría ocasionando graves errores de trazabilidad en el proyecto en relación a las disciplinas de Requisitos y Análisis.
+
+---
+# Reunión #7 (07/12/2023)
+## Planificación de la reunión
+1. Reuniones más cortas
+2. Fallos de implementación en testing
+3. Gestión de componentes del sistema
+4. Finalizar la reunión recopilando conclusiones constructivas
+  
+## Asistencia
+- Marcelo Chinarro Cabrero
+- Daniel Ayuso Del Campo
+- Samuel Espejo Gil
+- Noelia Díaz-Alejo Alejo
+- Antonio Campallo Gómez
+- Francisco Javier Luna Ortiz
+
+## 1. Reuniones más cortas
+En primer lugar, discutimos si deberíamos tener reuniones más cortas ya que lo único que hablamos gira en torno al trabajo de cada iteración y, en la wiki, se documenta en la página correspondiente a la iteración.
+
+Desde la primera reunión, llevábamos a cabo reuniones de aproximadamente 45 minutos más la reunión posterior a la sesión del laboratorio, que solían ser 15 minutos. Considerábamos que era lo que debíamos hacer para enterarnos de los objetivos del proyecto, de la gestión de configuración, de la gestión de las herramientas, del trabajo de cada uno, de la planificación... No sabíamos cómo abordar tanto sabiendo tan poco y esas reuniones tan largas creemos que han merecido la pena a la larga.
+
+Por tanto, se llevarán a cabo **reuniones más cortas** a partir de ahora.
+
+## 2. Fallos de implementación en testing
+En la it1, hubo algún fallo de implementación que fue solventado en la etapa de testing.
+
+**Nuestra duda es si deberían ser los de testing los que solucionen los fallos de los de implementación**. Pensamos que quizás se deberían comunicar los fallos a los de implementación y que sean ellos los que lo solucionen. Sin embargo, en el caso de que se localicen varios fallos de seguido la planificación se vería afectada y surgirían retrasos.
+
+En esta ocasión, eran fallos minuciosos que no merecía la pena comunicar a los de implementación para que los solucionaran ya que eran fallos de algún símbolo intercambiado, la eliminación de comentarios que indicaban donde debíamos hacer el testing, etc.
+
+No obstante, los de testing preguntaron a los de implementación para verificar si algunos aspectos eran fallos o no y se tomaron la libertad de cambiarlos por esta vez. 
+
+## 3. Gestión de componentes del sistema
+asdfasfd
+
+## 4. Finalizar la reunión recopilando conclusiones constructivas
+La reunión no sirvió para abarcar tanto aspectos generales como el tema de la duración de las reuniones y otros más concretos como los fallos de implementación en testing.
+
+Lo más importante fue lo hablado acerca de la gestión de los componentes de nuestro sistema.

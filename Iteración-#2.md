@@ -58,6 +58,8 @@ Se han creado los siguientes diagramas de Diseño con las siguientes clases:
 - **g**:
 - **EventoInformativo**: Clase de dominio encargada de mantener información sobre los eventos informativos.
 
+![DC - SRV - Gestion Eventos OI](https://github.com/RedBed24/ISO2-2023-B05/assets/114397907/2f05f2e3-cdfc-4480-8f4f-1eb9619512a2)
+
 ## Eventos
 
 Para intentar hacer una mayor reutilización de elementos, lo que ha llevado a crear un diagrama en la rama de la cual surgieron todas las otras del repositorio interno del VP.

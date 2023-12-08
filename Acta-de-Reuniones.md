@@ -390,7 +390,30 @@ En esta ocasión, eran fallos minuciosos que no merecía la pena comunicar a los
 No obstante, los de testing preguntaron a los de implementación para verificar si algunos aspectos eran fallos o no y se tomaron la libertad de cambiarlos por esta vez. 
 
 ## 3. Gestión de componentes del sistema
-asdfasfd
+
+En la clase del laboratorio se realizaron algunas preguntas respecto a los diferentes diagramas y otros temas de diseño e implementación.
+Nos dimos cuenta que cumplíamos con ciertos aspectos, como el tener los diferentes sistemas en diferentes diagramas, pero otros factores como la reutilización de clases, uso de interfaces y excepciones no lo llevábamos a cabo.
+Por ello, se planteó reestructurar el repositorio del Visual Paradigm de tal forma que tuviésemos unas clases comunes, en concreto, los eventos.
+Esto también se quería hacer en implementación, de tal forma que sólo tuviesemos un archivo de código fuente para cada clase.
+
+En un principio, no sabíamos cómo llevar a cabo esto, y se planteó que lo mejor sería que el código estuviera en el servidor y luego los otros sistemas lo usasen.
+Tampoco sabíamos cómo hacer esto, por lo que preguntamos a Ismael y nos dijo cómo hacerlo:
+
+1. En el VP, tendríamos que juntar las ramas para que se tuviesen en común los elementos de los eventos.
+2. Tendríamos que crear un nuevo proyecto maven para el código que quisiéramos reutilizar y añadirlo como dependencia en los proyectos que requieran de este.
+3. No tenemos porqué solucionar lo que ya hemos hecho, podemos suponer y obviar estos cambios y seguir con el proyecto como si estuvieran hechos.
+
+Con estas nociones, intentamos llevarlo a cabo:
+
+En el repositorio del Visual Paradigm, en la rama del laboratorio, a partir de la cual salen el resto de ramas para cada sistema, se creó un nuevo diagrama de clases que contenía los diferentes eventos que en un principio se podrían considerar.
+Además, había una serie de enums y excepciones.
+Se intentó llevar estos cambios como prueba a la rama del servidor, pero ello nos obligó a hacer algún commit y merge que parecía que cambiaba otros aspectos de otros diagramas relacionados.
+Se decidió no hacerlo en otras ramas por miedo a modificar demasiado, además de que actualmente no era necesario allí ya que esos sistemas no se habrían trabajado.
+
+Una vez creado el diagrama de clases de eventos, se generó el código de este y se creó una [nueva rama](https://github.com/RedBed24/ISO-2023-B05/tree/eventos/main) en el repositorio de GH para el desarrollo de estas.
+Luego, se intentó añadir este proyecto como dependencia en el servidor para comprobar si lo que habíamos hecho era correcto.
+No éramos capaces de resolver la dependencia puesto que no habíamos especificado un repositorio en el proyecto de los eventos.
+Esto lo descubriríamos mas tarde, y para un futuro, decidimos copiar el .jar generado de los eventos y ponerlo en el classpath.
 
 ## 4. Finalizar la reunión recopilando conclusiones constructivas
 La reunión no sirvió para abarcar tanto aspectos generales como el tema de la duración de las reuniones y otros más concretos como los fallos de implementación en testing.

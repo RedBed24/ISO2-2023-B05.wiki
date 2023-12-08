@@ -79,13 +79,13 @@ Realizado por Samuel y Marcelo (7/12/2023).
 
 Se pueden encontrar las ramas correspondientes al desarrollo en:
 
-- [Servidor](https://github.com/RedBed24/ISO-2023-B05/tree/server/feature/gestion_eventos_informativos)
-- [Cliente Informativo](https://github.com/RedBed24/ISO-2023-B05/tree/oi_asistencia/feature/gestion_eventos_informativos)
+- [Servidor](https://github.com/RedBed24/ISO2-2023-B05/tree/server/feature/gestion_eventos_informativos)
+- [Cliente Informativo](https://github.com/RedBed24/ISO2-2023-B05/tree/oi_asistencia/feature/gestion_eventos_informativos)
 
 Se ha intentado hacer rutilización de paquetes mediante creación de otro proyecto maven para los eventos y sus excepciones.
 Esto a llevado a la creación de otra rama:
 
-- [Eventos](https://github.com/RedBed24/ISO-2023-B05/tree/eventos/main)
+- [Eventos](https://github.com/RedBed24/ISO2-2023-B05/tree/eventos/main)
 
 Al intentar añadir este como dependencia a otros proyectos ha causado problemas ya que se debe subir a un repositorio.
 No vale el repositorio local como se pensaba.

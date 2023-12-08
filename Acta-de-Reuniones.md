@@ -410,7 +410,7 @@ Además, había una serie de enums y excepciones.
 Se intentó llevar estos cambios como prueba a la rama del servidor, pero ello nos obligó a hacer algún commit y merge que parecía que cambiaba otros aspectos de otros diagramas relacionados.
 Se decidió no hacerlo en otras ramas por miedo a modificar demasiado, además de que actualmente no era necesario allí ya que esos sistemas no se habrían trabajado.
 
-Una vez creado el diagrama de clases de eventos, se generó el código de este y se creó una [nueva rama](https://github.com/RedBed24/ISO-2023-B05/tree/eventos/main) en el repositorio de GH para el desarrollo de estas.
+Una vez creado el diagrama de clases de eventos, se generó el código de este y se creó una [nueva rama](https://github.com/RedBed24/ISO2-2023-B05/tree/eventos/main) en el repositorio de GH para el desarrollo de estas.
 Luego, se intentó añadir este proyecto como dependencia en el servidor para comprobar si lo que habíamos hecho era correcto.
 No éramos capaces de resolver la dependencia puesto que no habíamos especificado un repositorio en el proyecto de los eventos.
 Esto lo descubriríamos mas tarde, y para un futuro, decidimos copiar el .jar generado de los eventos y ponerlo en el classpath.

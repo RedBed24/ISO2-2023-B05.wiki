@@ -92,5 +92,6 @@ No vale el repositorio local como se pensaba.
 Tras hablar con Ismael descubrimos que se copiaría directamente el archivo .jar.
 Todo esto se discute con mayor énfasis en las reuniones.
 
-# Pruebas
-asdfasd
+# Pruebas  
+Realizado por Francisco Javier y Daniel (8/12/2023)  
+El proceso de testing de la iteración 2 ha concluido satisfactoriamente. Sin embargo, lamentamos informar que hemos experimentado un ligero retraso de un día en la implementación debido a un problema identificado durante la fase de implementación. Este retraso no afecta demasiado a la planificación global, debido que la iteracción 3 se comienza este lunes 11 de diciembre (como estaba planeado). En lo único que este problema nos ha condicionado es en aplazar el trabajo del testing un día más.

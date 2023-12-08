@@ -358,7 +358,7 @@ Todo lo acontecido en la reunión surgió a partir del trabajo de los miembros q
 **Al rehacer la planificación, olvidamos "cuidar" los repositorios de GitHub y de VPP y se encontraban en un estado desactualizado**. E incluso en el caso del repositorio de VPP, podríamos no habernos dado cuenta de que la Gestión de Configuración que hicimos no la estábamos aplicando, lo que acabaría ocasionando graves errores de trazabilidad en el proyecto en relación a las disciplinas de Requisitos y Análisis.
 
 ---
-# Reunión #7 (07/12/2023)
+# Reunión #7 (05/12/2023)
 ## Planificación de la reunión
 1. Reuniones más cortas
 2. Fallos de implementación en testing

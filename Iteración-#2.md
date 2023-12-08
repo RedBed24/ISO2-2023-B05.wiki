@@ -55,7 +55,7 @@ Se han creado los siguientes diagramas de Diseño con las siguientes clases:
 
 ## CD - SRV - Gestión Eventos Informativos
 
-- **g**:
+- **ControlEventoInformativo**: Clase de dominio para recibir los mensajes del cliente, validar la existencia de los datos y llevar a cabo las acciones que se requieran.
 - **EventoInformativo**: Clase de dominio encargada de mantener información sobre los eventos informativos.
 
 ![DC - SRV - Gestion Eventos OI](https://github.com/RedBed24/ISO2-2023-B05/assets/114397907/2f05f2e3-cdfc-4480-8f4f-1eb9619512a2)

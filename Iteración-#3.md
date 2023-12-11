@@ -15,7 +15,7 @@ Realizado por Antonio y Noelia (11/12/2023).
 
 Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes clases:
 ## Organizador Docente - Gestión de Encuestas Docentes
-* **IOrganizadorDocente**: clase encargada de la creación y gestión de eventos.
+* **IOrganizadorDocente**: clase encargada de la creación y gestión de encuestas.
 
 * **Control Encuestas**: clase de control para las diferentes tareas relacionadas con las encuestas.
 

@@ -1,4 +1,6 @@
 
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/1d6fdb53-6d6f-43cc-8b52-3d2cf0eeda6d)
+
 **Aclaración:** Sale en algún diagrama de la iteración anterior que lo hemos modificado hoy y la realidad es que no. Intentaremos tener cuidado con esto para no seguir arrastrando este fallo en futuras iteraciones.
 # Requisitos
 Realizado por Antonio y Noelia (04/12/2023).

@@ -419,3 +419,41 @@ Esto lo descubriríamos mas tarde, y para un futuro, decidimos copiar el .jar ge
 La reunión no sirvió para abarcar tanto aspectos generales como el tema de la duración de las reuniones y otros más concretos como los fallos de implementación en testing.
 
 Lo más importante fue lo hablado acerca de la gestión de los componentes de nuestro sistema.
+
+---
+# Reunión #8 (12/12/2023)
+## Planificación de la reunión
+1. Commits con versiones
+2. Sobre Maven
+3. Sobre releases
+4. Finalizar la reunión recopilando conclusiones constructivas
+  
+## Asistencia
+- Marcelo Chinarro Cabrero
+- Daniel Ayuso Del Campo
+- Samuel Espejo Gil
+- Noelia Díaz-Alejo Alejo
+- Antonio Campallo Gómez
+- Francisco Javier Luna Ortiz
+
+# 1. Commits con versiones
+En nuestras primeras iteraciones, los commits no tenían nombres que permitiesen identificar a qué versión del sistema pertenecen. Es decir, en los commits no había nombres representativos y, por tanto, no hay gestión de configuración en relación a los commits que se realizan.
+
+Para solventar los errores arrastrados de los commits hechos, hemos decidido usar **tags** para indicar los puntos en los que termina el trabajo de un sistema durante una iteración. Estos puntos serán **cada uno de los commits que indican la realización de un merge con la rama main del sistema correspondiente** e indicarán la versión lograda del sistema.
+
+Además, se documentará en [**Gestión de Configuración**](https://github.com/RedBed24/ISO2-2023-B05/wiki/Gesti%C3%B3n-de-Configuraci%C3%B3n), en el apartado de **Gestión de Cambios**, la ***nomenclatura de los commits*** a partir de ahora.
+
+# 2. Sobre Maven
+En primer lugar, nos dimos cuenta de un despiste: **no teníamos modelo de empaquetado en el pom (jar).**
+
+Luego, observamos que, en la rama del servidor, teníamos un paquete para el código correspondiente a cada uno de los cuatro clientes. Planteamos hacer un módulo Maven por cada uno de los clientes dentro de la misma rama.
+
+# 3. Sobre releases
+No hay releases que involucren todos los sistemas juntos. Habrá releases alpha, beta y final por cada uno de los sistemas.
+
+# 4. Finalizar la reunión recopilando conclusiones constructivas
+Aunque parezca escasa la documentación de esta reunión, mediante la supervisión de nuestro trabajo pudimos entender que no vamos mal, sino que nos faltan cosas importantes. 
+
+Se nos mencionó que, para entregar el proyecto, debíamos tener al menos 4 iteraciones hechas. Sí es cierto que sentimos algo de preocupación por entregar el proyecto, ya que justo el día de la entrega acabaríamos las pruebas de la it4 y tendríamos que hacer diversas tareas antes de entregarlo. En un principio, entendimos que el 29/12/2023 era la entrega. Sin embargo, nos vemos capaz de llegar al 22/12/2023.
+
+

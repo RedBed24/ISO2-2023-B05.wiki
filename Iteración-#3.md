@@ -1,3 +1,6 @@
+
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/ff444d99-70d7-4bd0-a98d-5ef09ac1be2d)
+
 # Requisitos
 Realizado por Antonio y Noelia (11/12/2023).
 

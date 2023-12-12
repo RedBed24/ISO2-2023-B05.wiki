@@ -16,9 +16,9 @@
 # Versiones actuales de los archivos de la planificación
 |**Archivo** |**Versión** | **Contenido** |
 | :-: | :-: | :-: |
-|[**Iteraciones_Lab**]()| _v.1.1.0_ | Secuencia de iteraciones y esfuerzos de las disciplinas (RADIT) en cada iteración |
-|[**Planificación_Lab_Excel**]() |_v.1.0.0_ | Calendario de la planificación |
-|[**Planificación_Lab_Word**]() | _v.1.0.0_| Iteración 0 |
+|[**Iteraciones_Lab**](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/marcelo_chinarro_alu_uclm_es/Documents/Calendario_Iteraciones_Lab.xlsx?d=w7ae50ef2bded411da53ed985e6989ee7&csf=1&web=1&e=UZXKLY)| _v.1.1.0_ | Secuencia de iteraciones y esfuerzos de las disciplinas (RADIT) en cada iteración |
+|[**Planificación_Lab_Excel**](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/samuel_espejo_alu_uclm_es/Documents/Planificacion_Lab_Excel.xlsx?d=w945ed3604da84831b0143068f9faf811&csf=1&web=1&e=joWMmn) |_v.1.0.0_ | Calendario de la planificación |
+|[**Planificación_Lab_Word**](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/Documents/Planificaci%C3%B3n_Lab_Word.docx?d=w92b19df77ae645d98a88dd8d02d989a8&csf=1&web=1&e=9gAQCF) | _v.1.0.0_| Iteración 0 |
 
 # Versiones actuales de los releases
 |**Release** |**Versión** |

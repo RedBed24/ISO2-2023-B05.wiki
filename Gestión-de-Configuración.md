@@ -11,6 +11,18 @@ El director abrirá **issues** según las tareas que se deban realizar y las asi
 
 Ante las peticiones de pull-requests, el director valorará si se deben realizar o no.
 
+### Nomenclatura de los commits
+La nomenclatura de los archivos será ***"Disciplina Sigla v.X.Y.Z"***:
+- ***Disciplina***: Requisitos, Análisis, Diseño, Implementación o Pruebas.
+- ***Sigla***: SR, OD, OI, GE o AE.
+- ***Versión del trabajo de cada disciplina***: v.0.1.0, v.0.2.0, etc. 
+
+La versión del commit **inicial** de cada disciplina debe ser la versión esperada del sistema para esa iteración. 
+
+La **versión Z (Patch)** cambiará según los fallos que surjan en la misma disciplina o las correcciones que deban realizarse para dar por concluida la disciplina en cuestión.
+
+Algunos ejemplos de nombres de commits son: "Implementación OD v.0.2.0" , "Análisis OI v.0.2.0", "Requisitos SR v.0.3.0", "Pruebas AE v.0.1.0", "Diseño GE v.0.1.0", "Implementación OD v.0.2.1", etc.
+
 # Gestión de Versiones
 Cada versión de cada sistema se representará mediante ***Semantic Versioning***, es decir, por **X.Y.Z** siendo:
 - **X - Major**. Cambios que rompen con la compatibilidad.

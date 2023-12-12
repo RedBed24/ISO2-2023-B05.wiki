@@ -446,10 +446,12 @@ Además, se documentará en [**Gestión de Configuración**](https://github.com/
 # 2. Sobre Maven
 En primer lugar, nos dimos cuenta de un despiste: **no teníamos modelo de empaquetado en el pom (jar).**
 
-Luego, observamos que, en la rama del servidor, teníamos un paquete para el código correspondiente a cada uno de los cuatro clientes. Planteamos hacer un módulo Maven por cada uno de los clientes dentro de la misma rama.
+Luego, observamos que, en la rama del servidor, teníamos un paquete para el código correspondiente a cada uno de los cuatro clientes. Planteamos hacer **un módulo Maven por cada uno de los clientes dentro de la misma rama**.
 
 # 3. Sobre releases
-No hay releases que involucren todos los sistemas juntos. Habrá releases alpha, beta y final por cada uno de los sistemas.
+No hay releases que involucren todos los sistemas juntos. 
+
+Habrá releases alpha, beta y final **por cada uno de los sistemas**.
 
 # 4. Finalizar la reunión recopilando conclusiones constructivas
 Aunque parezca escasa la documentación de esta reunión, mediante la supervisión de nuestro trabajo pudimos entender que no vamos mal, sino que nos faltan cosas importantes. 

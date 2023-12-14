@@ -42,10 +42,11 @@ Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes
 
 # Diseño
 
-asdasd
+Realizado por Samuel y Marcelo (14/12/2023).
 
 # Implementación
-asdasd
+
+Realizado por Samuel y Marcelo (14/12/2023).
 
 # Pruebas  
 asdasd

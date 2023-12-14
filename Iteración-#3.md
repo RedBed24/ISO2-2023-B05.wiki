@@ -44,6 +44,16 @@ Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes
 
 Realizado por Samuel y Marcelo (14/12/2023).
 
+En al crear los diagramas, nos dimos cuenta de que en Análisis se había reusado las interfaces, tanto las gráficas como las de comunicación con el servidor.
+No estamos seguros sobre si esto debería ser así ya que pensando en cómo podría ser gráficamente, lo lógico sería que existiera una pantalla para las encuentas y otra para los eventos.
+Para la comunicación con el servidor se ha pensado algo muy parecido, ya que son comunicaciones de cosas diferentes, lo más probable es que esté en otra clase.
+Por esto mismo, se ha decidido usar otras clases diferentes, en otros paquetes diferentes.
+Esto se discutirá más a fondo en la reunión de la semana que viene.
+
+## Organizador Docente - Gestión de Encuestas Docentes
+
+## Servidor - Gestión de encuestas OD
+
 # Implementación
 
 Realizado por Samuel y Marcelo (14/12/2023).

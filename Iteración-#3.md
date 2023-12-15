@@ -72,5 +72,8 @@ Esto se discutirá más a fondo en la reunión de la semana que viene.
 Realizado por Samuel y Marcelo (14/12/2023).
 
 # Pruebas
+Realizado por Francisco Javier y Daniel (15/12/2023)  
 
-asdasd
+Hemos completado con éxito la fase de testing de la iteración 3. Después de rigurosas pruebas y análisis exhaustivos, podemos confirmar que todas las funcionalidades han sido implementadas de manera correcta y eficiente.
+
+Los resultados obtenidos durante el proceso de testing son altamente satisfactorios, demostrando la robustez y estabilidad del sistema. Se han abordado todas las incidencias identificadas durante las pruebas, y el producto final cumple con los requisitos especificados en el alcance del proyecto.

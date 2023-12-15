@@ -56,10 +56,16 @@ Esto se discutirá más a fondo en la reunión de la semana que viene.
 - **EncuestaDocente**: Clase de dominio que mantiene la información sobre las encuestas.
 - **ControlEncuestaDocente**: Clase de dominio encargada de llevar a cabo las peticiones del usuario y pedir la comunicación con el servidor.
 
+![DC - Gestión Encuentas Docentes](https://github.com/RedBed24/ISO2-2023-B05/assets/69651116/bde95a45-6008-4492-b812-d9f4d1aab196)
+
+
 ## Servidor - Gestión de encuestas OD
 
 - **EncuestaDocente**: Clase de dominio que mantiene la información sobre las encuestas.
 - **ControlEncuestaDocente**: Clase de dominio encargada de llevar a cabo las peticiones del usuario y controlar la comunicación con el cliente.
+
+![DC - SRV - Gestion Encuestas Docentes](https://github.com/RedBed24/ISO2-2023-B05/assets/69651116/c6f665e1-d703-45a5-9dbf-16dbadf0f686)
+
 
 # Implementación
 

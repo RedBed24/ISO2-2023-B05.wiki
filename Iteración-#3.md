@@ -52,11 +52,19 @@ Esto se discutirá más a fondo en la reunión de la semana que viene.
 
 ## Organizador Docente - Gestión de Encuestas Docentes
 
+- **IEncuestasOrganizadorDocente**: Clase de presentación que se encarga de comunicarse con el usuario y asegurar que los datos sean correctos en forma.
+- **EncuestaDocente**: Clase de dominio que mantiene la información sobre las encuestas.
+- **ControlEncuestaDocente**: Clase de dominio encargada de llevar a cabo las peticiones del usuario y pedir la comunicación con el servidor.
+
 ## Servidor - Gestión de encuestas OD
+
+- **EncuestaDocente**: Clase de dominio que mantiene la información sobre las encuestas.
+- **ControlEncuestaDocente**: Clase de dominio encargada de llevar a cabo las peticiones del usuario y controlar la comunicación con el cliente.
 
 # Implementación
 
 Realizado por Samuel y Marcelo (14/12/2023).
 
-# Pruebas  
+# Pruebas
+
 asdasd

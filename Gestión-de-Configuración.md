@@ -68,6 +68,15 @@ A continuación se detallan, las versiones de cada uno de los sistemas según el
 
 Ver [Planificación_Lab_Word](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/Documents/Planificaci%C3%B3n_Lab_Word.docx?d=w92b19df77ae645d98a88dd8d02d989a8&csf=1&web=1&e=2NfXHH).
 
+## Aprendizaje
+
+En las dos últimas semanas del trabajo hemos conseguido entender algunos factores muy importantes como la organización de un proyecto en módulos.
+Planteamos dividir el servidor en módulos donde cada módulo se encargaba de trabajar con cada sistema cliente, además de un módulo extra para el main.
+Por falta de tiempo, decididmos no llevar esto a acabo y simplemente dejarlo indicado aquí.
+
+Tras descubir cómo dividir los proyectos en módulos, nos dimos cuenta de que nuestra planificación de las versiones tampoco era correcta.
+Habría que tener más granularidad y especificar en qué versión se encontraba cada módulo en cada iteración.
+
 ### Gestión de Versiones en el repositorio de Visual Paradigm Online
 Se crearán 5 ramas en el repositorio de VPP: **una para cada sistema.**
 

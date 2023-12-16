@@ -71,6 +71,14 @@ Esto se discutirá más a fondo en la reunión de la semana que viene.
 
 Realizado por Samuel y Marcelo (14/12/2023).
 
+- [Servidor](https://github.com/RedBed24/ISO2-2023-B05/tree/server/feature/gestion_encuestas_docentes)
+- [Cliente Docente](https://github.com/RedBed24/ISO2-2023-B05/tree/od_asistencia/feature/gestion_encuestas_docentes)
+
+Se ha visto cómo dividir proyectos en módulos.
+Para ello, se ha planteado cambiar el servidor de packaging jar a pom y crear un módulo para los paquetes relativos a cada sistema, además de crear otro módulo para el main.
+Es decir, los paquetes relativos a los docentes, irían en un módulo.
+Se pondría una dependencia en el módulo del main respecto a los otros módulos.
+
 # Pruebas
 Realizado por Francisco Javier y Daniel (15/12/2023)  
 

@@ -13,31 +13,29 @@ Se han capturado los requisitos para la iteración y se han añadido como el flu
 ![Flujo Principal](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/3902af4b-6d9a-4f1a-b015-26a22ee1c469)
 
 # Análisis
-Realizado por Antonio y Noelia (11/12/2023).
+Realizado por Antonio y Noelia (18/12/2023).
 
 Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes clases:
-## Organizador Docente - Gestión de Encuestas Docentes
-* **IOrganizadorDocente**: clase encargada de la creación y gestión de encuestas.
+## Organizador Informativo - Gestión de Encuestas de Calidad
+* **IOrganizadorInformativoEncuesta**: clase encargada de la creación y gestión de encuestas.
 
 * **Control Encuestas**: clase de control para las diferentes tareas relacionadas con las encuestas.
 
 * **Encuesta**: datos de las encuestas.
 
-* **IServidor**: clase que comunica con el servidor.
+* **IServidorEncuesta**: clase que comunica con el servidor.
 
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737553/dec3ba5d-9702-4586-abe7-d485432d000f)
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/877f4afa-585e-4518-a0c6-c6a6c257f81a)
 
+## Servidor - Gestión de encuestas OI
 
-## Servidor - Gestión de encuestas OD
-
-* **ISistemaOD**: clase que funciona como comunicación entre el sistema del organizador docente y el servidor.
+* **ComSistemaOIEncuestas**: clase que funciona como comunicación entre el sistema del organizador docente y el servidor.
 
 * **Control Encuestas**: clase de control para las diferentes tareas relacionadas con las encuestas.
 
 * **Encuesta**: datos de las encuestas.
 
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737553/af6d0a11-f52f-48b6-a1bc-4e7b9f31aa31)
-
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/8d58fec0-91eb-42b9-b561-7cb87ebfb9ec)
 
 # Diseño
 asdasd

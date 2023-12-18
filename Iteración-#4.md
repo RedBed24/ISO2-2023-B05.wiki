@@ -35,7 +35,7 @@ Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes
 
 * **Encuesta**: datos de las encuestas.
 
-![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/8d58fec0-91eb-42b9-b561-7cb87ebfb9ec)
+![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/7cdadf7b-5da7-4892-a102-e99167e15b58)
 
 # Diseño
 asdasd

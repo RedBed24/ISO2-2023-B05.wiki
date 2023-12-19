@@ -1,6 +1,34 @@
 # Como grupo
+Estamos aprendiendo a base de tortas y de lo que podemos. Si aprendemos de esta manera, no nos explican la manera en la que deberíamos hacerlo. Nos dicen cómo NO, pero no nos dicen cómo sí.
 
-Al final del proyecto
+Clases de laboratorio más prácticas y menos teóricas.
+
+Es un laboratorio muy colaborativo y se mejora mucho trabajando en grupo. Como es tan estricto, hace que seas más organizativo y trabajador. 
+
+Primeras clase: prácticas. Después: evaluaciones.
+### Introducción
+Queremos dar nuestra opinión acerca del laboratorio de ISO2 a partir de las experiencias vividas. Hay tanto puntos positivos como negativos que, probablemente, influyan en las opiniones individuales de los miembros del grupo. 
+
+En primer lugar, consideramos que nuestro trabajo merece una **nota global de un 7**. Primero, por el esfuerzo que hemos hecho todos a pesar de la dificultad y del desconocimiento inicial. Luego, debemos ser honestos con nosotros mismos y hay que valorar también cómo de buenos han sido los resultados. Creemos que el balance se encuentra en una nota de un 7.
+
+### Puntos negativos y propuestas de mejora
+***Consideramos que no ha estado lo suficientemente bien planteado el laboratorio.*** 
+
+Muchas sesiones de laboratorio eran más teóricas que prácticas. En este laboratorio, el tiempo es oro. Sobre todo al principio y las sesiones iniciales tan teóricas no contribuían a aprovecharlo de forma práctica. Probablemente, la parte más dura del proyecto es el inicio. Al principio de curso, los alumnos estamos ociosos y aquellas sesiones puede que marquen la diferencia entre ir bien e ir mal. ***Proponemos que las clases de laboratorio sean más prácticas y menos teóricas.***
+
+Por otro lado, está el tema de las herramientas: **Visual Paradigm, GitHub, Maven y JUnit**. Honestamente, pensábamos que se iban a mostrar pequeños ejemplos en clase pero no fue así. Exceptuando Visual Paradigm (ISO1), lo que ocurrió realmente es que tuvimos que investigarlo por nuestra cuenta, aunque siempre con ayuda de las diapositivas y el profesor Ismael. Este acontecimiento nos quitó bastante tiempo del necesario y eso se acabó notando. ***Proponemos la siguiente organización del laboratorio:***
+1) **Introducción al laboratorio.**
+2) **GitHub.**
+3) **Maven.**
+4) **JUnit.**
+5) **Supervisiones de proyectos** hasta el final del laboratorio. Aquí era cuando empezábamos a entender cómo debíamos actuar **en nuestro proyecto.**
+
+No es trágico anticipar conceptos en las prácticas como las pruebas unitarias, la gestión de configuración o la calidad antes de ser vistos en teoría. De hecho, muchas veces se ven más claros los conceptos teóricos enseñando pequeños ejemplos prácticos antes. **Además, si el trabajo teórico comparte el mismo enunciado que el de prácticas no es necesaria una sesión de laboratorio para explicarlo**. Si acaso, un hueco para dudas sobre el mismo. **Y siempre están las diapositivas, los profesores o Internet para consultar conceptos que no se entiendan.**
+
+Luego, está la inmensa carga de trabajo. Probablemente, este asunto se agrave debido a los dos que se han comentado. Tener que investigar acerca de las herramientas, empezar a entender a mediados de noviembre, 
+ Cr Carga de trabajo.
+### Puntos positivos
+
 
 # Individual
 ## Marcelo

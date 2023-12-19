@@ -16,7 +16,14 @@ Al final
 Al final
 
 ## Antonio
-Al final
+Nota que creo que tenemos: 7.5
+
+- Opinión sobre el laboratorio:
+No me ha llegado a gustar del todo, si que me parece útil a la hora de la verdad, ya que es una simulación de la vida real, pero me ha parecido que ha habido demasiada carga de trabajo y demasiado descontrol en cuanto a la hora de saber como lo llevamos.
+El no recibir tanta retroalimentación, en los momentos que la hemos recibido, yo por lo menos me he llegado a agobiar bastante. Esto debido a que en la primera que hubo me pareció que ya íbamos demasiado avanzados en el laboratorio. 
+También me ha parecido que las clases de laboratorio han sido demasiado teóricas y que deberían haberse tratado desde un principio JUnit y Maven para haberlo asimilado mejor.
+Aún así, el trato del profesor (Ismael Caballero) ha sido bastante bueno y bastante cercano, siempre con bromas que hacen más amenas las clases.
+
 
 ## Fran
 Nota que creo que tenemos: 7.5

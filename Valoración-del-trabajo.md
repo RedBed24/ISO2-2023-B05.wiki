@@ -23,7 +23,23 @@ No me ha llegado a gustar del todo, si que me parece útil a la hora de la verda
 El no recibir tanta retroalimentación, en los momentos que la hemos recibido, yo por lo menos me he llegado a agobiar bastante. Esto debido a que en la primera que hubo me pareció que ya íbamos demasiado avanzados en el laboratorio. 
 También me ha parecido que las clases de laboratorio han sido demasiado teóricas y que deberían haberse tratado desde un principio JUnit y Maven para haberlo asimilado mejor.
 Aún así, el trato del profesor (Ismael Caballero) ha sido bastante bueno y bastante cercano, siempre con bromas que hacen más amenas las clases.
-
+- Mejoras:
+* Más clases de laboratorio de Maven y JUnit y menos teóricas.
+* Menos carga de trabajo.
+* Más retroalimentación.
+- Cosas que he aprendido:
+* Manejar mucho mejor GitHub
+* Utilizar repositorios en Visual Paradigm
+* Analizar un texto y de este obtener los requisitos
+* Trabajar con Visual Paradigm
+* Maven (aunque no lo he llegado a entender del todo)
+* JUnit (tampoco lo he llegado a entender del todo)
+* Solventar problemas que surgen, adaptabilidad.
+* Trabajar en equipo
+- Consejos: 
+* Empezar con la planificación lo antes posible para poder empezar todo antes.
+* No bloquearse con los fallos que se tengan, hay que saber actuar rápido.
+* La comunicación entre los miembros del equipo es muy importante, sin esto no se saca.
 
 ## Fran
 Nota que creo que tenemos: 7.5

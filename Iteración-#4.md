@@ -48,6 +48,8 @@ Realizado por Samuel y Marcelo (20/12/2023).
 - **Encuesta**: Clase de dominio encargada de mantener la información sobre las encuestas.
 - **IServidorEncuesta**: Clase de comunicación encargada de llevar a cabo las comunicaciones con el servidor.
 
+![oi encuestas](https://github.com/RedBed24/ISO2-2023-B05/assets/114397907/8a86e42e-226a-4661-a07b-d225e584b95f)
+
 ## Servidor - Gestión de encuestas OI
 
 En este nos dimos cuenta que en iteraciones pasadas marcamos claramente que las clases de encuestas eran del docente, pero en el análisis de esta iteración se ha contemplado que son las mismas encuentas, por lo que se reusan las clases de control y de encuesta.
@@ -56,6 +58,8 @@ Esto nos ha llevado a tener que renombrar las clases de iterciones pasadas para 
 - **ComSistemaOIEncuestas**: Clase de comunicación con el cliente informativo.
 - **Control Encuestas**: Clase de domino reusada para llevar a cabo las operaciones pedidas a través de la comunicación.
 - **Encuesta**: Clase de dominio reusada para mantener la informacións sobre las encuestas.
+
+![srv encuestas](https://github.com/RedBed24/ISO2-2023-B05/assets/114397907/18524806-47f2-4972-b8f9-cd55a54b1db2)
 
 # Implementación
 

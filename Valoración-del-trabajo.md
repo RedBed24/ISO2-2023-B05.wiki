@@ -40,10 +40,10 @@ Por último, pero no por ello menos importante, están lógicamente todos los co
 ### Resumiendo
 |**PUNTOS POSITIVOS** |**PROPUESTAS PARA LOS PUNTOS NEGATIVOS** |
 | :-: | :-: |
-| Desarrolla "soft skills" y, general, **valores humanos** | Hacer clases **más prácticas** y menos teóricas, con pequeños ejemplos en clase |
+| Desarrolla "soft skills" y, en general, **valores humanos** | Hacer clases **más prácticas** y menos teóricas, con pequeños ejemplos en clase |
 | Provoca en el alumno una **introspección** acerca de su forma de trabajar | Modificar la **organización del laboratorio**.<p> Por ejemplo, 1) Introducción al Lab 2) GitHub 3) Maven 4) JUnit Resto) Supervisiones </p> |
 | Conocimientos aplicables **a cualquier rama de informática** | Estudiar la **carga de trabajo** según el cambio en los dos puntos anteriores |
-| Juega un papel importante en la disciplina del alumno | Proporcionar **pautas iniciales** que sirvan de indicación, no como guía, para **"suavizar las tortas"** |
+| Juega un papel importante en la **disciplina** del alumno | Proporcionar **pautas iniciales** que sirvan de indicación, no como guía, para **"suavizar las tortas"** |
 
 
 # Individual

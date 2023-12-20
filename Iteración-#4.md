@@ -38,10 +38,35 @@ Se han creado los siguientes Diagramas de Clases de Análisis con las siguientes
 ![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737627/7cdadf7b-5da7-4892-a102-e99167e15b58)
 
 # Diseño
-asdasd
+
+Realizado por Samuel y Marcelo (20/12/2023).
+
+## Organizador Informativo - Gestión de Encuestas de Calidad
+
+- **IOrganizadorInformativoEncuesta**: Clase de presentación encargada de validar los datos del usuario y pedir acciones al control.
+- **Control Encuestas**: Clase de dominio que coordina las acciones del usuario y las comunicaciones con el servidor.
+- **Encuesta**: Clase de dominio encargada de mantener la información sobre las encuestas.
+- **IServidorEncuesta**: Clase de comunicación encargada de llevar a cabo las comunicaciones con el servidor.
+
+## Servidor - Gestión de encuestas OI
+
+En este nos dimos cuenta que en iteraciones pasadas marcamos claramente que las clases de encuestas eran del docente, pero en el análisis de esta iteración se ha contemplado que son las mismas encuentas, por lo que se reusan las clases de control y de encuesta.
+Esto nos ha llevado a tener que renombrar las clases de iterciones pasadas para porder usarlas.
+
+- **ComSistemaOIEncuestas**: Clase de comunicación con el cliente informativo.
+- **Control Encuestas**: Clase de domino reusada para llevar a cabo las operaciones pedidas a través de la comunicación.
+- **Encuesta**: Clase de dominio reusada para mantener la informacións sobre las encuestas.
+
 # Implementación
 
-asdasd
+Realizado por Samuel y Marcelo (21/12/2023).
+
+El problema antes mencionado en el [diseño del servidor](#servidor---gestic3b3n-de-encuestas-oi-2) implicaría crear un módulo nuevo de encuestas.
+Y este módulo habría sido trabajado en 2 iteraciones, en la [3](Iteración-#3.md) <!-- El link no funciona porque Dani decidió usar # --> y esta, por lo que la versión de este sería la v.0.2.0.
+*Como al final se determinó no dividir el servidor en módulos por tiempo, aunque se dijo cómo se haría, esta parte queda también especificada, pero no llevadada a cabo*.
+
+- [Rama de trabajo para el organizador informativo]()
+- [Rama de trabajo para el servidor]()
 
 # Pruebas
 asdasd

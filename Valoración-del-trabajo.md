@@ -51,7 +51,22 @@ Por último, pero no por ello menos importante, están lógicamente todos los co
 Al final
 
 ## Dani
-Al final
+A mi parecer, **la nota que nos merecemos es un 7**: una nota que refleja el equilibrio entre esfuerzos, constancia y resultados.
+
+> Honestamente, creo que la opinión grupal refleja bastante los principales puntos del laboratorio, tanto positivos como negativos. **Por eso, no me voy a repetir y voy a ir más allá**.
+
+**Me encanta que este laboratorio pretenda enseñar valores humanos**. Uno de mis hobbies es escribir. Concretamente, escribir canciones en torno a ellos. Hasta ahora, no ha habido una sola asignatura que los haya tratado directamente. En todas, los valores han estado en un segundo plano por debajo de los conocimientos. Sin embargo, en la gran mayoría reinciden en el desarrollo de las "soft skills" que tanto se buscan.
+
+Sinceramente, me da bastante pena lo que acabo de comentar. **Antes que informático, soy humano**. Y podrá parecer una tontería, pero hasta en los estudios se pueden ver qué actitudes son más puras que otras solo con experimentar en trabajos grupales, meras conversaciones, situaciones adversas... ¿Qué quiero decir con toda esta parrafada? Pues, en realidad, gracias. ***Gracias por priorizar los valores sobre el conocimiento***. No sé mis compañeros, pero **yo no recuerdo otra ocasión en la que un profesor me agradeciera haber trabajado tanto y se disculpara por aplicar los mejores métodos que conoce**.
+
+A mí me gusta la informática, pero siempre me pregunto si realmente será lo mío en el futuro. Como el futuro es incierto, me centro en cosas mucho más generales e importantes como las lecciones que aprendo y los valores que saco. **Creo que hice bien al elegir la rama de ISO**. En cierto modo, creo que es la rama que más puede acercarse a mi forma de ser y a mis objetivos.
+
+Brevemente, los conocimientos que más he disfrutado aprender han sido los relacionados con **GitHub, Gestión de Configuración, Iteración 0 (Planificación) y Trazabilidad**. De hecho, he empezado a aplicar algo de gestión de configuración en algún proyecto individual de este curso (Sistemas Distribuidos) con la nomenclatura de los commits, por ejemplo. Lo que menos me ha gustado ha sido la gestión de las sesiones de **Maven y JUnit**: probablemente el único que ha aprendido de Maven ha sido Samu porque se encargó él de crear los repositorios y de pelearse con la herramienta a más no poder (contrátenle, es el mejor).
+
+**¿Consejos para futuros alumnos?** 
+- Pues, primero, que abran la boca. **Hablad**. Para convertiros en lo que queréis ser, tenéis que actuar. ¿No es este laboratorio una simulación? Pues tomaos este laboratorio como si fuera un escape room y, al mal tiempo, buena cara. Aunque cueste aplicarlo, estar callado y hablar para quejarse no ayudará absolutamente nada.
+- Otro consejo es que **intenten tomar las riendas en el grupo**. Cargar con diversas responsabilidades a la vez te convierte en una persona disciplinada. Y no solo por desarrollo individual. En el tema de teoría de mantenimiento, daréis lo que se llama la "*Teoría de las ventanas rotas*". Puede darse el caso de que otra persona acepte tareas porque sí. Si no lo ha pensado bien, se saturará, generará malos resultados y luego acabará perjudicando a todo el grupo. **Si tú crees que puedes cargar con diversas responsabilidades y estás totalmente seguro de que las harás lo mejor que puedas, abrázalas y asume el cargo**. Si a lo que te he dicho, le añades el concepto de **comunicación**, te has pasado ISO2 y serás el fcking boss (aunque si te da Ismael tendrás que aceptar que él tiene ese papel). **Así que no seas cobarde,** que te vas a equivocar igual. Y al menos si eres valiente, podrás aprender en primera persona de ello.
+- El último consejo que puedo dar es que **generéis confianza en el grupo**. Confianza en dos sentidos. Primero, que tú puedas pensar que, para una tarea importante, ellos estarán dispuestos a darlo todo si tú te saturas y tienes problemas. Y segundo, que ellos puedan pensar de ti lo mismo. La intención muchas veces es más importante que el propio intento, pero en esos casos se debe diferenciar bien entre amabilidad y sinceridad.
 
 ## Samu
 Al final

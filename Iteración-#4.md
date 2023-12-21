@@ -59,7 +59,7 @@ Esto nos ha llevado a tener que renombrar las clases de iterciones pasadas para 
 - **Control Encuestas**: Clase de domino reusada para llevar a cabo las operaciones pedidas a través de la comunicación.
 - **Encuesta**: Clase de dominio reusada para mantener la informacións sobre las encuestas.
 
-![srv encuestas](https://github.com/RedBed24/ISO2-2023-B05/assets/114397907/18524806-47f2-4972-b8f9-cd55a54b1db2)
+![DC - SRV - Gestión Encuestas Informativas](https://github.com/RedBed24/ISO2-2023-B05/assets/69651116/1689a14b-8c28-4d22-a15e-32f6b07109aa)
 
 # Implementación
 

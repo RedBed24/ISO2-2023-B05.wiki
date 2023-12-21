@@ -51,7 +51,7 @@ Por último, pero no por ello menos importante, están lógicamente todos los co
 Al final
 
 ## Dani
-A mi parecer, **la nota que nos merecemos es un 7**: una nota que refleja el equilibrio entre esfuerzos, constancia y resultados.
+A mi parecer, **la nota que nos merecemos es un 7**: una nota que refleja el equilibrio entre esfuerzo, constancia y resultados.
 
 > Honestamente, creo que la opinión grupal refleja bastante los principales puntos del laboratorio, tanto positivos como negativos. **Por eso, no me voy a repetir y voy a ir más allá**.
 

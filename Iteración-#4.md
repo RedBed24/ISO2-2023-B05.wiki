@@ -48,7 +48,7 @@ Realizado por Samuel y Marcelo (20/12/2023).
 - **Encuesta**: Clase de dominio encargada de mantener la información sobre las encuestas.
 - **IServidorEncuesta**: Clase de comunicación encargada de llevar a cabo las comunicaciones con el servidor.
 
-![oi encuestas](https://github.com/RedBed24/ISO2-2023-B05/assets/114397907/8a86e42e-226a-4661-a07b-d225e584b95f)
+![CD - OI - Gestión Encuestas Informativas](https://github.com/RedBed24/ISO2-2023-B05/assets/69651116/e3a44323-1a06-4814-8391-14860f8eaa35)
 
 ## Servidor - Gestión de encuestas OI
 
@@ -69,8 +69,8 @@ El problema antes mencionado en el [diseño del servidor](#servidor---gestic3b3n
 Y este módulo habría sido trabajado en 2 iteraciones, en la [3](Iteración-#3.md) <!-- El link no funciona porque Dani decidió usar # --> y esta, por lo que la versión de este sería la v.0.2.0.
 *Como al final se determinó no dividir el servidor en módulos por tiempo, aunque se dijo cómo se haría, esta parte queda también especificada, pero no llevadada a cabo*.
 
-- [Rama de trabajo para el organizador informativo]()
-- [Rama de trabajo para el servidor]()
+- [Rama de trabajo para el organizador informativo](https://github.com/RedBed24/ISO2-2023-B05/tree/oi_asistencia/feature/gestion_encuestas_informativas)
+- [Rama de trabajo para el servidor](https://github.com/RedBed24/ISO2-2023-B05/tree/server/feature/gestion_encuestas_informativas)
 
 # Pruebas
 asdasd

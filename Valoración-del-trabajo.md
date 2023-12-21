@@ -92,10 +92,8 @@ Aún así, el trato del profesor (Ismael Caballero) ha sido bastante bueno y bas
 2. Utilizar repositorios en Visual Paradigm
 3. Analizar un texto y de este obtener los requisitos
 4. Trabajar con Visual Paradigm
-5. Maven (aunque no lo he llegado a entender del todo)
-6. JUnit (tampoco lo he llegado a entender del todo)
-7. Solventar problemas que surgen, adaptabilidad.
-8. Trabajar en equipo
+5. Solventar problemas que surgen, adaptabilidad.
+6. Trabajar en equipo
 - Consejos: 
 1. Empezar con la planificación lo antes posible para poder empezar todo antes.
 2. No bloquearse con los fallos que se tengan, hay que saber actuar rápido.

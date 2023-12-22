@@ -104,6 +104,9 @@ Así, conseguiremos identificar fácilmente las versiones de nuestros componente
 - Una rama **hotfixes** para errores urgentes
 - Una rama **releases** o ramas de pre - producción
 - Una rama **develop** o rama de desarrollo
+
+**NOTA**. ***Deberíamos haber aplicado los 4 tipos de rama mencionados para cada uno de los sistemas. Hemos utilizado la rama main de cada sistema como si fuera la rama develop de cada uno porque tomamos como ejemplo el Git Flow general mostrado en teoría e intentamos aplicarlo. Sin embargo, en teoría era en un mismo sistema.***
+
 - Cinco ramas **main** o ramas de sistemas que representen cada uno de los sistemas a desarrollar. **Estas ramas se abren desde la rama develop**:
     - Una rama que represente el sistema de los organizadores docentes: **od_asistencia/main**
     - Una rama que represente el sistema de los organizadores informativos y divulgativos: **oi_asistencia/main**
@@ -115,6 +118,7 @@ Así, conseguiremos identificar fácilmente las versiones de nuestros componente
 En la siguiente imagen, se muestran las **interacciones** entre la **rama de desarrollo**, las **ramas de sistemas** y las **ramas de características**:
 
 ![image](https://github.com/RedBed24/ISO2-2023-B05/assets/114737367/81b70290-4c2c-4377-a05b-7f559e4416d4)
+
 
 # Construcción del sistema
 La construcción del sistema es el proceso de creación del ejecutable del sistema completo. Con **Maven**, lograremos compilar y vincular los componentes de los sistemas de manera que conseguiremos la integración de todos los sistemas en un solo ejecutable.

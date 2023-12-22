@@ -72,5 +72,10 @@ Y este módulo habría sido trabajado en 2 iteraciones, en la [3](Iteración-#3.
 - [Rama de trabajo para el organizador informativo](https://github.com/RedBed24/ISO2-2023-B05/tree/oi_asistencia/feature/gestion_encuestas_informativas)
 - [Rama de trabajo para el servidor](https://github.com/RedBed24/ISO2-2023-B05/tree/server/feature/gestion_encuestas_informativas)
 
-# Pruebas  
+# Pruebas   
+Realizado por Francisco Javier y Daniel (22/12/2023)
+
+Hemos completado con éxito la fase de testing de la iteración 4. Después de rigurosas pruebas y análisis exhaustivos, podemos confirmar que todas las funcionalidades han sido implementadas de manera correcta y eficiente.
+
+Los resultados obtenidos durante el proceso de testing son altamente satisfactorios, demostrando la robustez y estabilidad del sistema. Se han abordado todas las incidencias identificadas durante las pruebas, y el producto final cumple con los requisitos especificados en el alcance del proyecto.
 El testing está oficialmente en el pasado, y IT4 ha finalizado sin contratiempos ni retrasos. ¡Excelente trabajo!

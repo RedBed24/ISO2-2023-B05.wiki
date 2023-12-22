@@ -82,7 +82,7 @@ Un aspecto negativo que veo es aprender a base de equivocarnos. Aunque es verdad
 Por otra parte, las herramientas que hemos utilizado son muy útiles. Aunque no he tenido la oportunidad de aprender sobre todas ellas, me ha gustado especialmente Visual Paradigm y GitHub. No sabía antes que era un módulo, un sistema o un componente, cómo funcionaban las versiones, etc. De lo que estoy muy segura es que todo lo que he aprendido me servirá para un futuro :)
 
 
-Por último, quiero agradecer a nuestro profesor Ismael y a mis compañeros de equipo, que siempre han estado allí para ayudarme. Sino hubierais estado conmigo este curso, no hubiera sido lo mismo.  Me lo he pasado genial en las clases y reuniones. De lo único de lo que me arrepiento es que no practicamos lo suficiente el timing. Feliz navidad a todos y nos vemos a la vuelta de los exámenes. Un saludo y abrazo de vuestra compañera Natalia Noelia. 
+Por último, quiero agradecer a nuestro profesor Ismael y a mis compañeros de equipo, que siempre han estado allí para ayudarme. Sino hubierais estado conmigo este curso, no hubiera sido lo mismo.  Me lo he pasado genial en las clases y reuniones. De lo único de lo que me arrepiento es que no practicamos lo suficiente el team. Feliz navidad a todos y nos vemos a la vuelta de los exámenes. Un saludo y abrazo de vuestra compañera Natalia Noelia. 
 
 
 ## Antonio

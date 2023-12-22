@@ -69,7 +69,55 @@ Brevemente, los conocimientos que más he disfrutado aprender han sido los relac
 - El último consejo que puedo dar es que **generéis confianza en el grupo**. Confianza en dos sentidos. Primero, que tú puedas pensar que, para una tarea importante, ellos estarán dispuestos a darlo todo si tú te saturas y tienes problemas. Y segundo, que ellos puedan pensar de ti lo mismo. La intención muchas veces es más importante que el propio intento, pero en esos casos se debe diferenciar bien entre amabilidad y sinceridad.
 
 ## Samu
-Al final
+
+Nota: 8.5
+
+#### Opinión
+
+Considero que he trabajado mucho, y aún más, aprendido.
+Como director, me he encargado de hacer **muchas** cosas, de lo que más orgulloso estoy es el puesta en marcha de maven.
+En el repositorio no se ha quedado como quería, aún mas modularizado, por falta de tiempo, pero por lo menos he aprendido cómo se hace, además de añadir cosas como la generación de javadoc.
+Todavía me faltan cosas por aprender, como el crear un jar con las dependencias embebidas, cosa que intenté y no salió.
+Todo esto me interesa ya que, en un futuro, tengo ideas para crear proyectos de java, por lo que todo lo aprendido me viene de maravilla, por eso me metí con tanto énfasis a esta parte.
+
+También es importante hablar sobre lo que no estoy orgulloso:
+El estado final del repositorio, no creo que represente para nada todo lo que se podría haber hecho.
+El diseño, del que he sido partícipe, está cogido con pinzas.
+Se nota mi inexperiencia con aplicaciones cliente-servidor, y no creo que la próxima vez, ni la siguente consiga hacer un diseño de calidad.
+Todo esto queda como campo de pruebas, qué remedio...
+
+Ha sido un trabajo muy muy laborioso, pero creo que ha merecido la pena y mucho.
+El hecho de haber investigado tanto y haber sufrido tantos problemas hace que uno aprenda, puede que no sea la mejor manera, pero se consigue.
+
+Creo que ya puedo decir qué es un módulo y como distinguir entre ellos, además de saber cuándo se va a trabajar en cada uno, y por ende, saber en qué versión se estará en cada momento.
+Definitivamente me queda mucho por refinar, pero tengo una idea mucho más concreta que al principio.
+Tengo la visión 3D, nuestro superpoder de ingenieros software mucho más desarrollada.
+
+Me da mucha rabia el que no hayamos podido hacer el testing por parejas como se dijo en clase, quería poder quejarme a mis compas sobre lo que habían hecho.
+De hecho, al resto de parejas les di pautas sobre cómo podrían cambiar su código para que se tuviese un cambio, en mi opinión, más simple.
+
+A mí me ha gustado el trabajo, pero la verdad es que creo que muchos no han aprendido tanto como yo.
+Es posible que el hecho de que me haya metido yo en los sectores que he estado haya hecho que deniege aprendizaje a mis amigos.
+Por desgracia, soy un egoísta en ese sentido, quiero aprender, aunque si queires aprender conmigo, te ayudaré cuanto pueda.
+
+#### Puntos Negativos
+
+- No se es capaz de mostar todo lo aprendido, o por lo menos para alguien que ha aprendido tanto como yo.
+- Es una metodología de trabajo/estudio muy difícil, requiere mucha disciplina.
+- Muy fácil de fallar y arrastrar estos fallos y muy costoso solucionarlos.
+
+#### Positivos
+
+- Aprendes cuanto quieres.
+
+#### Consejos
+
+Si no quieres trabajar, coge testing.
+
+Si queires aprender, métete a lo más chungo que veas, atrévete a cambiar el pom, intenta ser tú quien maneje el repositorio.
+En definitiva, ve a comerte el mundo.
+
+*Quien tiene piés, da un traspiés.*
 
 ## Noelia
 Creo que nos merecemos un 7, por todo nuestro esfuerzo a lo largo del curso.

@@ -48,7 +48,7 @@ Por último, pero no por ello menos importante, están lógicamente todos los co
 
 # Individual
 ## Marcelo
-En mi opnión, **la nota que nos podndría es un 8,5**. Creo que hemos cumplido con las expectativas del profesor a la hora de trabajar en equipo, ser constantes y detectar con rapidez los errores y arreglarlos de la mejor manera y de la forma más organizada posible. Además, el producto final obtenido es bastante completo y ha sido terminado con puntualidad.  
+En mi opnión, **la nota que nos pondría es un 8,5**. Creo que hemos cumplido con las expectativas del profesor a la hora de trabajar en equipo, ser constantes y detectar con rapidez los errores y arreglarlos de la mejor manera y de la forma más organizada posible. Además, el producto final obtenido es bastante completo y ha sido terminado con puntualidad.  
   
 **En cuanto a las clases**, el profesor ha enfocado las clases de una manera interactiva y su manera de explicar no ha hecho nada dificil la tarea de aprender conceptos nuevos, mostrándo a la clase la "Ingeniería de Software" como un negocio en el que el trabajo en equipo y la colaboración suponen un factor imprescindíble en la manera de trabajar. Destacando también la importancia de la metodología de trabajo y la interacción con el cliente, creando el simil de "vosotros sois los desarrolladores, eso me convierte en vuestro jefe" y todo lo relacionado con las "soft-skills" de las que hablábamos antes.  
   

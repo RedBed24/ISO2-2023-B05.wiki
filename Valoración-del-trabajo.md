@@ -51,7 +51,7 @@ Por último, pero no por ello menos importante, están lógicamente todos los co
 Al final
 
 ## Dani
-A mi parecer, **la nota que nos merecemos es un 7**: una nota que refleja el equilibrio entre esfuerzo, constancia y resultados.
+A mi parecer, **la nota que nos merecemos es un 7.5**: una nota que refleja el equilibrio entre esfuerzo, constancia y resultados.
 
 > Honestamente, creo que la opinión grupal refleja bastante los principales puntos del laboratorio, tanto positivos como negativos. **Por eso, no me voy a repetir y voy a ir más allá**.
 
@@ -120,7 +120,7 @@ En definitiva, ve a comerte el mundo.
 *Quien tiene piés, da un traspiés.*
 
 ## Noelia
-Creo que nos merecemos un 7, por todo nuestro esfuerzo a lo largo del curso.
+Creo que nos merecemos un 7.5, por todo nuestro esfuerzo a lo largo del curso.
 
 
 Lo que más me ha gustado ha sido la colaboración en grupo. En el resto de laboratorio, nos piden hacer un código. Este puede estar bien o mal. Sin embargo, el laboratorio de ISOII no trata de eso. Lo importante es trabajar en equipo. Ningún laboratorio nos ha enseñado eso y es un enfoque crucial, porque cuando terminemos la carrera, trabajaremos de esta forma. Cada persona es de una forma y hay que aprender a trabajar entre nosotros. Como dijo Aristóteles “El hombre es un ser social por naturaleza”. Necesitamos de otros para sobrevivir. El factor más importante para ello es la comunicación. Tenemos que aprender a comunicarnos con nuestro equipo. Si un compañero se equivoca, se debe señalar el error. Si necesitas ayuda, puedes acudir al equipo, etc. Cada uno de nosotros puede aportar buenas ideas, críticas constructivas que ayuden a mejorar el trabajo. Además, sin la comunicación podemos llegar a conflictos debido a que algún miembro del equipo sienta que está trabajando más que el resto.
@@ -159,7 +159,7 @@ Aún así, el trato del profesor (Ismael Caballero) ha sido bastante bueno y bas
 3. La comunicación entre los miembros del equipo es muy importante, sin esto no se saca.
 
 ## Fran
-Nota que creo que tenemos: 7.5. En mi opinión es una nota justa. Refleja que podemos mejorar aún más, pero es señal de nuestro esfuerzo y constancia mostrados durante todo el curso.
+Nota que creo que tenemos: 8. En mi opinión es una nota justa. Refleja que podemos mejorar aún más, pero es señal de nuestro esfuerzo y constancia mostrados durante todo el curso.
 
 - Opinión sobre el laboratorio:   
 Si tuviera que decir si me gusta o no me gusta, si me ha servido o no..., globalmente es un buen laboratorio que te ayuda a ver desde una perspectiva "más real" lo que implica desarrollar software. No es como las clases teóricas que todo se supone o uno se lo tiene que imaginar. En este laboratorio hemos vivido una especie de "simulación" de lo que es desarrollar el software en una empresa. La respuesta es, sí, me ha gustado. Cambiaría algunas cosas como las que indico más adelante, pero mi opinión es sumamente positiva. 

@@ -110,6 +110,5 @@ Otra cosa que tengo que agradecer es sobre nuestro profesor de laboratorio (tamb
 Personalmente agradecería que se explicaran todos los conceptos relacionados con la práctica primero (JUnit por ejemplo). Ya que se nos ha presentado la situación de tener que hacer testing sin dar nada de JUnit antes y esto se refleja en repetir trabajo y enfrentarnos a problemas que podríamos haber evitado al explicarlo antes.
 Otra posible mejora sería que se hicieran más clases de evaluación. Desde mi experiencia personal, he de decir que son las clases donde más aprendo, me ayudan a corregir errores y aprender de ellos. Son en estas clases donde todo ilusionados vamos a nuestro "fucking boss" a mostrarle nuestros avances y este nos dice que la mayoría está mal o que hay que cambiarlo. Es aquí donde realmente se aprende, cuando te caes y te vuelves a levantar. 
 
-- Resumen:
-  
+- Resumen:  
 Básicamente si tengo que resumir este laboratorio en una frase sería: "Aprender a base de guantazos". Pero eso no es malo, al revés, estoy seguro que cosas que he aprendido de esta manera, las voy a retener mucho mejor que conceptos que simplemente he memorizado y vomitado en el examen.

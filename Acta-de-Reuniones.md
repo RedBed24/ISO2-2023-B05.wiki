@@ -436,26 +436,60 @@ Lo más importante fue lo hablado acerca de la gestión de los componentes de nu
 - Antonio Campallo Gómez
 - Francisco Javier Luna Ortiz
 
-# 1. Commits con versiones
+## 1. Commits con versiones
 En nuestras primeras iteraciones, los commits no tenían nombres que permitiesen identificar a qué versión del sistema pertenecen. Es decir, en los commits no había nombres representativos y, por tanto, no hay gestión de configuración en relación a los commits que se realizan.
 
 Para solventar los errores arrastrados de los commits hechos, hemos decidido usar **tags** para indicar los puntos en los que termina el trabajo de un sistema durante una iteración. Estos puntos serán **cada uno de los commits que indican la realización de un merge con la rama main del sistema correspondiente** e indicarán la versión lograda del sistema.
 
 Además, se documentará en [**Gestión de Configuración**](https://github.com/RedBed24/ISO2-2023-B05/wiki/Gesti%C3%B3n-de-Configuraci%C3%B3n), en el apartado de **Gestión de Cambios**, la ***nomenclatura de los commits*** a partir de ahora.
 
-# 2. Sobre Maven
+## 2. Sobre Maven
 En primer lugar, nos dimos cuenta de un despiste: **no teníamos modelo de empaquetado en el pom (jar).**
 
 Luego, observamos que, en la rama del servidor, teníamos un paquete para el código correspondiente a cada uno de los cuatro clientes. Planteamos hacer **un módulo Maven por cada uno de los clientes dentro de la misma rama**.
 
-# 3. Sobre releases
+## 3. Sobre releases
 No hay releases que involucren todos los sistemas juntos. 
 
 Habrá releases alpha, beta y final **por cada uno de los sistemas**.
 
-# 4. Finalizar la reunión recopilando conclusiones constructivas
+## 4. Finalizar la reunión recopilando conclusiones constructivas
 Aunque parezca escasa la documentación de esta reunión, mediante la supervisión de nuestro trabajo pudimos entender que no vamos mal, sino que nos faltan cosas importantes. 
 
 Se nos mencionó que, para entregar el proyecto, debíamos tener al menos 4 iteraciones hechas. Sí es cierto que sentimos algo de preocupación por entregar el proyecto, ya que justo el día de la entrega acabaríamos las pruebas de la it4 y tendríamos que hacer diversas tareas antes de entregarlo. En un principio, entendimos que el 29/12/2023 era la entrega. Sin embargo, nos vemos capaz de llegar al 22/12/2023.
+
+---
+# Reunión #9 (19/12/2023)
+## Planificación de la reunión
+1. Releases
+2. Repositorios de Testing
+3. Apartado de autoevaluación
+4. Último punto sobre Gestión de Configuración
+5. Finalizar la reunión recopilando conclusiones constructivas
+  
+## Asistencia
+- Marcelo Chinarro Cabrero
+- Daniel Ayuso Del Campo
+- Samuel Espejo Gil
+- Noelia Díaz-Alejo Alejo
+- Antonio Campallo Gómez
+- Francisco Javier Luna Ortiz
+
+## 1. Releases
+Nos dimos cuenta hablando en el laboratorio de que tenemos que hacer una release alpha, beta y final **por sistema**.
+
+De hecho, apuntamos en un principio cuándo se harían las releases pero algunos sistemas ni siquiera estaban suficientemente desarrollados como para lanzarlas. Algunos estaban incluso sin nada porque no llegamos a las iteraciones a partir de las que se trabajaban.
+
+## 2. Repositorios de Testing
+Hablamos de la gestión de las **implementaciones** y las **pruebas** para los repositorios de Testing y la planificación hasta el día de la entrega.
+
+## 3. Apartado de autoevaluación
+Recopilamos ideas en conjunto para documentar la **opinión grupal** y esbozar algunas opiniones individuales sueltas. 
+
+## 4. Último punto sobre Gestión de Configuración
+Ver NOTA de [Gestión de Configuración](https://github.com/RedBed24/ISO2-2023-B05/wiki/Gesti%C3%B3n-de-Configuraci%C3%B3n) (Ramificación).
+
+## 5. Finalizar la reunión recopilando conclusiones constructivas
+Acabamos de concretar los puntos claves a tratar para llegar al día de la entrega. Sabemos que tendríamos que trabajar duro hasta el último día y concluimos con el apartado de autoevaluación exponiendo nuestras opiniones y experiencias.
 
 

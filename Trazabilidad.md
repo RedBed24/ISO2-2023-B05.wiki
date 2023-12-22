@@ -21,35 +21,35 @@
 |[**Planificación_Lab_Word**](https://pruebasaluuclm-my.sharepoint.com/:w:/r/personal/daniel_ayuso2_alu_uclm_es/Documents/Planificaci%C3%B3n_Lab_Word.docx?d=w92b19df77ae645d98a88dd8d02d989a8&csf=1&web=1&e=9gAQCF) | _v.1.0.0_| Iteración 0 |
 
 # Versiones actuales de los releases
+## Servidor
+|**Release** |**Versión** |
+| :-: | :-: |
+|[**Alpha**](https://github.com/RedBed24/ISO2-2023-B05/releases/tag/Servidor-v.0.4.0-alpha) | _Servidor-v.0.4.0-alpha_ |
+|[**Beta**](https://github.com/RedBed24/ISO2-2023-B05/releases/tag/Servidor-v.0.4.0-beta) |_Servidor-v.0.4.0-beta_ |
+|[**Final**](https://github.com/RedBed24/ISO2-2023-B05/releases/tag/Servidor-v.0.4.1-final) | _Servidor-v.0.4.1-final_|
+
 ## Organizador Docente
 |**Release** |**Versión** |
 | :-: | :-: |
-|[**Alpha**]() | _v.0.6.0_ |
-|[**Beta**]() |_v.1.0.0_ |
-|[**Final**]() | _v.1.0.X_|
+|[**Alpha**](https://github.com/RedBed24/ISO2-2023-B05/releases/tag/Organizador-Docente-v.0.2.0-alpha) | _Organizador-Docente-v.0.2.0-alpha_ |
+|[**Beta**](https://github.com/RedBed24/ISO2-2023-B05/releases/tag/Organizador-Docente-v.0.2.0-beta) |_Organizador-Docente-v.0.2.0-beta_ |
+|[**Final**](https://github.com/RedBed24/ISO2-2023-B05/releases/tag/Organizador-Docente-v.0.2.0-final) | _Organizador-Docente-v.0.2.0-final_|
 
 ## Organizador Informativo
 |**Release** |**Versión** |
 | :-: | :-: |
-|[**Alpha**]() | _v.0.6.0_ |
-|[**Beta**]() |_v.1.0.0_ |
-|[**Final**]() | _v.1.0.X_|
+|[**Alpha**](https://github.com/RedBed24/ISO2-2023-B05/releases/tag/Organizador-Informativo-v.0.2.0-alpha) | _Organizador-Informativo-v.0.2.0-alpha_ |
+|[**Beta**](https://github.com/RedBed24/ISO2-2023-B05/releases/tag/Organizador-Informativo-v.0.2.0-beta) |_Organizador-Informativo-v.0.2.0-beta_ |
+|[**Final**](https://github.com/RedBed24/ISO2-2023-B05/releases/tag/Organizador-Informativo-v.0.2.1-final) | _Organizador-Informativo-v.0.2.1-final_|
 
-## Gestor de Eventos
+## Gestor de Eventos - NO HAY NADA
 |**Release** |**Versión** |
 | :-: | :-: |
 |[**Alpha**]() | _v.0.6.0_ |
 |[**Beta**]() |_v.1.0.0_ |
 |[**Final**]() | _v.1.0.X_|
 
-## Asistentes a Eventos
-|**Release** |**Versión** |
-| :-: | :-: |
-|[**Alpha**]() | _v.0.6.0_ |
-|[**Beta**]() |_v.1.0.0_ |
-|[**Final**]() | _v.1.0.X_|
-
-## Servidor
+## Asistentes a Eventos - NO HAY NADA
 |**Release** |**Versión** |
 | :-: | :-: |
 |[**Alpha**]() | _v.0.6.0_ |

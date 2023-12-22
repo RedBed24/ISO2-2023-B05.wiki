@@ -2,7 +2,7 @@
 ### Introducción
 Queremos dar nuestra opinión acerca del laboratorio de ISO2 a partir de las experiencias vividas. Hay tanto puntos positivos como negativos que, probablemente, influyan en las opiniones individuales de los miembros del grupo. 
 
-En primer lugar, consideramos que nuestro trabajo merece una **nota global de un 7**. Primero, por el esfuerzo que hemos hecho todos a pesar de la dificultad y del desconocimiento inicial. Luego, debemos ser honestos con nosotros mismos y hay que valorar también cómo de buenos han sido los resultados. Creemos que el balance se encuentra en una nota de un 7.
+En primer lugar, consideramos que nuestro trabajo merece una **nota global de un 7.5/8**. Primero, por el esfuerzo que hemos hecho todos a pesar de la dificultad y del desconocimiento inicial. Luego, debemos ser honestos con nosotros mismos y hay que valorar también cómo de buenos han sido los resultados. Creemos que el balance se encuentra en una nota de un 7.5/8.
 
 ### Puntos negativos y propuestas de mejora
 > Consideramos que la metodología del laboratorio no ha estado lo suficientemente bien planteada.
